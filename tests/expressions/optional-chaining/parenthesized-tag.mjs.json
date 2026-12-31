@@ -1,7 +1,10 @@
 {
   "sources": [
+    "https://github.com/prettier/prettier/issues/16455",
     "https://github.com/biomejs/biome/pull/12745",
-    "https://github.com/biomejs/biome/commit/86be8b84db6218cb3d89c0cfabc4f97388d9beb5"
+    "https://github.com/biomejs/biome/pull/13613",
+    "https://github.com/biomejs/biome/commit/86be8b84db6218cb3d89c0cfabc4f97388d9beb5",
+    "https://github.com/biomejs/biome/blob/b5b2004a21365881eac301e63416d521dc042d4a/crates/biome_js_formatter/tests/specs/prettier/js/chain-expression/tagged-template-literals.js#L2"
   ],
   "topics": [
     "format"
