@@ -1,0 +1,14 @@
+{
+  "sources": [
+    "https://github.com/biomejs/biome/issues/13763",
+    "https://github.com/biomejs/biome/commit/96cc3527d03ad96f9ff52dbc5069e8b4b18155f9"
+  ],
+  "topics": [
+    "parser"
+  ],
+  "features": [
+    "delete",
+    "sequence-expression",
+    "private-accessors"
+  ]
+}

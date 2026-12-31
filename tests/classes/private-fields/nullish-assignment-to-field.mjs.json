@@ -1,0 +1,14 @@
+{
+  "sources": [
+    "https://github.com/evanw/esbuild/issues/1418",
+    "https://github.com/evanw/esbuild/commit/748d8b4853c771512a93ab37eab857e66aafdcad"
+  ],
+  "topics": [
+    "transform"
+  ],
+  "features": [
+    "private-fields",
+    "logical-assignment",
+    "nullish-coalescing"
+  ]
+}

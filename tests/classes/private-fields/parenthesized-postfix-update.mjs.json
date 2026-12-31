@@ -1,0 +1,14 @@
+{
+  "sources": [
+    "https://github.com/microsoft/TypeScript/issues/49935",
+    "https://github.com/microsoft/TypeScript/commit/c0072aad8073f453e86ca07c2f5b0017545c8289"
+  ],
+  "topics": [
+    "transform"
+  ],
+  "features": [
+    "private-fields",
+    "update-expression",
+    "parentheses"
+  ]
+}

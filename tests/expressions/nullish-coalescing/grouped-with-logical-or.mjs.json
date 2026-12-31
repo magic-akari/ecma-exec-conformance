@@ -1,0 +1,14 @@
+{
+  "sources": [
+    "https://github.com/microsoft/TypeScript/issues/62307",
+    "https://github.com/microsoft/TypeScript/commit/4f94cb2aa4ddea1a18af210a0ff4d8cd88d60cba"
+  ],
+  "topics": [
+    "codegen"
+  ],
+  "features": [
+    "nullish-coalescing",
+    "logical-or",
+    "parentheses"
+  ]
+}

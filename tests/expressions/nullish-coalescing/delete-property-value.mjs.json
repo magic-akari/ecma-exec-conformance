@@ -1,0 +1,12 @@
+{
+  "sources": [
+    "https://github.com/terser/terser/issues/1801"
+  ],
+  "topics": [
+    "minify"
+  ],
+  "features": [
+    "nullish-coalescing",
+    "delete"
+  ]
+}
