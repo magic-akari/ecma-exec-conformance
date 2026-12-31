@@ -1,0 +1,13 @@
+{
+  "sources": [
+    "https://github.com/oven-sh/bun/pull/50932",
+    "https://github.com/oven-sh/bun/commit/bd19847eeb7e089802d77a705d40723054bf0d3c"
+  ],
+  "topics": [
+    "transform"
+  ],
+  "features": [
+    "class-fields",
+    "parameter-shadowing"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "sources": [
+    "https://github.com/evanw/esbuild/issues/3538",
+    "https://github.com/evanw/esbuild/commit/566b29598651234097ded9b14c900296bfc0bc42"
+  ],
+  "topics": [
+    "transform"
+  ],
+  "features": [
+    "super",
+    "class-fields"
+  ]
+}
