@@ -1,0 +1,12 @@
+{
+  "sources": [
+    "https://github.com/babel/babel/issues/5428"
+  ],
+  "topics": [
+    "codegen"
+  ],
+  "features": [
+    "await",
+    "logical-or"
+  ]
+}

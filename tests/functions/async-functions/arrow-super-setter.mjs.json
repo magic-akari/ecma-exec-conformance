@@ -1,0 +1,15 @@
+{
+  "sources": [
+    "https://github.com/microsoft/TypeScript/issues/46828",
+    "https://github.com/microsoft/TypeScript/commit/3abd351c0eea55758f27ee5558a4a1525b77f45b"
+  ],
+  "topics": [
+    "transform"
+  ],
+  "features": [
+    "async-functions",
+    "arrow-functions",
+    "super",
+    "setters"
+  ]
+}

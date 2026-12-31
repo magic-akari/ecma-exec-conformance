@@ -1,0 +1,14 @@
+{
+  "sources": [
+    "https://github.com/microsoft/typescript-go/pull/4104",
+    "https://github.com/microsoft/TypeScript/commit/8fb645fed711569fc3839debe189f28a9b59e5db"
+  ],
+  "topics": [
+    "transform"
+  ],
+  "features": [
+    "async-functions",
+    "super",
+    "default-parameters"
+  ]
+}

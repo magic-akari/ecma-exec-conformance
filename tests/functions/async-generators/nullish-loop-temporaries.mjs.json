@@ -1,0 +1,14 @@
+{
+  "sources": [
+    "https://github.com/microsoft/TypeScript/issues/37418",
+    "https://github.com/microsoft/TypeScript/commit/38ff7762ec3b9eccf63161ddb449ab9a86975401"
+  ],
+  "topics": [
+    "transform"
+  ],
+  "features": [
+    "async-generators",
+    "for-await-of",
+    "nullish-coalescing"
+  ]
+}

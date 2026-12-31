@@ -1,0 +1,15 @@
+{
+  "sources": [
+    "https://github.com/microsoft/typescript-go/pull/4103",
+    "https://github.com/microsoft/TypeScript/commit/468b29ab3cb42a349913111c09b6105e82d514e9"
+  ],
+  "topics": [
+    "transform"
+  ],
+  "features": [
+    "class-fields",
+    "async-functions",
+    "arrow-functions",
+    "this"
+  ]
+}
