@@ -1,0 +1,16 @@
+{
+  "sources": [
+    "https://github.com/swc-project/swc/issues/1918",
+    "https://github.com/swc-project/swc/commit/72c9f4373aa4e3ddf40c5f1c5ac2a89198b471fa",
+    "https://github.com/babel/babel/issues/13490"
+  ],
+  "topics": [
+    "transform"
+  ],
+  "features": [
+    "for-await-of",
+    "async-iteration",
+    "promises",
+    "evaluation-order"
+  ]
+}
