@@ -1,0 +1,12 @@
+{
+  "sources": [
+    "https://github.com/terser/terser/commit/04039eba203169cefefee19b4aadb6c1ff184c30"
+  ],
+  "topics": [
+    "minify"
+  ],
+  "features": [
+    "switch",
+    "var-hoisting"
+  ]
+}

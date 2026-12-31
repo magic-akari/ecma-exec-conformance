@@ -1,0 +1,14 @@
+{
+  "sources": [
+    "https://github.com/oven-sh/bun/issues/6750",
+    "https://github.com/oven-sh/bun/commit/68146d054435c069e96e40bb1253d0000956ddf4"
+  ],
+  "topics": [
+    "codegen",
+    "minify"
+  ],
+  "features": [
+    "switch",
+    "undefined"
+  ]
+}
