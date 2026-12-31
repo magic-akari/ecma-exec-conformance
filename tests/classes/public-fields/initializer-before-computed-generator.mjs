@@ -1,8 +1,10 @@
 class Stream {
-  item = 4;
+  items = new Set();
   *[Symbol.iterator]() {
-    yield this.item;
+    yield* this.items;
   }
 }
 
-export default [...new Stream()];
+const stream = new Stream();
+stream.items.add(4);
+export default [...stream];

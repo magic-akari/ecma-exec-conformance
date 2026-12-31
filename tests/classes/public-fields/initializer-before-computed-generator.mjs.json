@@ -9,6 +9,7 @@
   "features": [
     "class-fields",
     "generators",
-    "computed-properties"
+    "computed-properties",
+    "new-expression"
   ]
 }
