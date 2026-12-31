@@ -6,10 +6,12 @@ generated output and pass/fail reports outside the corpus.
 
 ## Select and reduce cases
 
+- Select cases where a tool turns valid JavaScript into invalid code or
+  changes its runtime behavior. Look for regressions in transforms,
+  minification, formatting, parsing and code generation. Even a simple
+  parse-and-print round trip can expose a bug.
 - Trace regression tests and fixes back to the original report. Identify the
   operation that triggered the bug and the observable effect that exposed it.
-  Include parser and printer bugs when valid input can lead to invalid output
-  or a change in runtime behavior.
 - Write a small, self-contained example with neutral names and data. Preserve
   evaluation order, scope and the triggering syntax. If a reduction is
   uncertain, try both versions with the affected tool when available.
@@ -33,14 +35,30 @@ the assignment result. Replacing the call with a variable loses coverage.
   matter. Focus on JavaScript for now. JSX and TypeScript are deferred.
 - Keep execution deterministic and bounded. Avoid dependencies, file and
   network access, randomness, wall-clock timing and host-specific error text.
-- Export the simplest value that captures the behavior, e.g.
-  `export default count` or `export default { value, calls }`. For async
-  cases, export the Promise directly, e.g. `export default run()`.
-  Preserve the order of calls and awaits.
 - Record evaluation order by pushing events into an array. Test identity
   inside the fixture and export the boolean. Catch expected exceptions or
   rejections and export a stable observation such as `error.name`. Leave
   unexpected failures visible.
+
+## Export type
+
+Use the simplest `Output` that captures the behavior, e.g. `count` or
+`{ value, calls }`. Only the top-level result may be a native Promise.
+
+```ts
+type Value =
+  | null | undefined | boolean | number | bigint | string
+  | Value[]
+  | { [key: string]: Value };
+
+type Output = Value | Promise<Value>;
+```
+
+Keep the data acyclic. Use plain objects with own string keys and data
+properties. Arrays may have holes. Keep functions, proxies, accessors and
+class instances inside the fixture. For example, export `map.size` or
+`[...map]` to observe a Map, or export a getter's result and call count.
+For async cases, preserve call and await order.
 
 ## Record provenance
 

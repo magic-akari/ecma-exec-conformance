@@ -22,8 +22,8 @@ should export `[3, 2]` before and after rewriting.
 
 - Discover fixtures under [`tests/`](tests/). Read the default export of
   `.mjs` files or `module.exports` of `.cjs` files.
-- Export a comparable value or a native Promise that fulfills with one.
-  Check that both exports use the same form before awaiting either.
+- Export [plain data](AGENTS.md#export-type) or a native Promise that fulfills
+  with it. Check that both exports use the same form before awaiting either.
 - Use deep equality, e.g. `util.isDeepStrictEqual` in Node.js. Treat `NaN` as
   equal to itself. Distinguish `-0` from `0` and array holes from `undefined`.
 - Each fixture has a [JSON sidecar][metadata] named `<filename>.json`.
