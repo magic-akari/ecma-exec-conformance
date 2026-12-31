@@ -1,0 +1,15 @@
+{
+  "sources": [
+    "https://github.com/swc-project/swc/issues/12658",
+    "https://github.com/swc-project/swc/commit/0bd2b2e94a020234753ff262c7f283169cc0dc1a"
+  ],
+  "topics": [
+    "transform"
+  ],
+  "features": [
+    "for-loop",
+    "closures",
+    "arrow-functions",
+    "update-expression"
+  ]
+}

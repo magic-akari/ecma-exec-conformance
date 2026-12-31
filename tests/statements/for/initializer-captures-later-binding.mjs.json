@@ -1,0 +1,14 @@
+{
+  "sources": [
+    "https://github.com/swc-project/swc/issues/12767",
+    "https://github.com/swc-project/swc/commit/5eca8ae195c8f0fef3c40e3d92aaa381b3f3a620"
+  ],
+  "topics": [
+    "transform"
+  ],
+  "features": [
+    "for-loop",
+    "lexical-binding",
+    "closures"
+  ]
+}

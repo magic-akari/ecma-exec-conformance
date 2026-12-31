@@ -1,0 +1,15 @@
+{
+  "sources": [
+    "https://github.com/swc-project/swc/issues/12433",
+    "https://github.com/swc-project/swc/blob/28c33708dc691a64358255b5aec02f1c7eb62cdf/crates/swc_ecma_transforms_compat/tests/for-of/issue-12433/modes/exec.js"
+  ],
+  "topics": [
+    "transform"
+  ],
+  "features": [
+    "for-of",
+    "labelled-statement",
+    "continue",
+    "break"
+  ]
+}
