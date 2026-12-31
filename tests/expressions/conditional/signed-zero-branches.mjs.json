@@ -1,0 +1,14 @@
+{
+  "sources": [
+    "https://github.com/evanw/esbuild/issues/1159",
+    "https://github.com/evanw/esbuild/pull/1160",
+    "https://github.com/evanw/esbuild/commit/06452f92f8429ac17e04788f5f578f2f94341ab9"
+  ],
+  "topics": [
+    "minify"
+  ],
+  "features": [
+    "conditional-expression",
+    "negative-zero"
+  ]
+}

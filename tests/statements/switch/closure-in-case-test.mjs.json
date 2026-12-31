@@ -1,0 +1,15 @@
+{
+  "sources": [
+    "https://github.com/evanw/esbuild/issues/4573",
+    "https://github.com/evanw/esbuild/commit/f7ae61f6b2a77dc2fc3229a6bb21fb44c3fb8f5b"
+  ],
+  "topics": [
+    "minify"
+  ],
+  "features": [
+    "switch",
+    "closures",
+    "block-scope",
+    "sequence-expression"
+  ]
+}

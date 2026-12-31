@@ -1,0 +1,15 @@
+{
+  "sources": [
+    "https://github.com/evanw/esbuild/issues/1121",
+    "https://github.com/evanw/esbuild/commit/ef9d29e0a466ade11f022189bfd4d3101d3217d7"
+  ],
+  "topics": [
+    "minify"
+  ],
+  "features": [
+    "logical-and",
+    "sequence-expression",
+    "assignment-expression",
+    "short-circuit"
+  ]
+}
