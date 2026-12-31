@@ -1,0 +1,14 @@
+{
+  "sources": [
+    "https://github.com/terser/terser/issues/1740",
+    "https://github.com/terser/terser/commit/8fa44c8f92fefc7cb7444b662f32c15f872de523"
+  ],
+  "topics": [
+    "codegen"
+  ],
+  "features": [
+    "tagged-templates",
+    "yield-star",
+    "generators"
+  ]
+}

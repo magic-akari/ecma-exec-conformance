@@ -1,0 +1,14 @@
+{
+  "sources": [
+    "https://github.com/terser/terser/issues/1591",
+    "https://github.com/terser/terser/commit/cd8170310b247685d26bfa00f3108817a0f1455e"
+  ],
+  "topics": [
+    "parser"
+  ],
+  "features": [
+    "template-literals",
+    "yield",
+    "generators"
+  ]
+}

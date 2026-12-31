@@ -1,0 +1,17 @@
+{
+  "sources": [
+    "https://github.com/swc-project/swc/issues/12893",
+    "https://github.com/swc-project/swc/commit/228dbe3023a32dc5a8dc0f903b512ef2310bd029",
+    "https://github.com/terser/terser/issues/1740",
+    "https://github.com/terser/terser/commit/8fa44c8f92fefc7cb7444b662f32c15f872de523"
+  ],
+  "topics": [
+    "codegen",
+    "transform"
+  ],
+  "features": [
+    "tagged-templates",
+    "async-functions",
+    "await"
+  ]
+}

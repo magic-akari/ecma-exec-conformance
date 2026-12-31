@@ -1,0 +1,13 @@
+{
+  "sources": [
+    "https://github.com/terser/terser/issues/1691",
+    "https://github.com/terser/terser/commit/af7bdce160aa532f15b2c20c4cabe9835aef3bd6"
+  ],
+  "topics": [
+    "codegen"
+  ],
+  "features": [
+    "tagged-templates",
+    "new-expression"
+  ]
+}
