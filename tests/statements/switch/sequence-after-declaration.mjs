@@ -1,9 +1,11 @@
 const log = [];
-const item = { size: 3 };
-let total = 1;
-switch (item.size) {
-  case 3:
-    var current = item;
-    (total += current.size), log.push(total);
+const source = { entry: { size: 3, id: 4 } };
+const state = { total: 1 };
+const scale = n => n * 2;
+const record = (obj, id, offset) => log.push(obj.total, id + offset);
+switch (source.entry.id) {
+  case 4:
+    var current = source.entry;
+    (state.total += scale(current.size)), record(state, current.id, 0);
 }
-export default [total, log];
+export default [state.total, log];

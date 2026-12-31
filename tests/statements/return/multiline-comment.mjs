@@ -1,9 +1,8 @@
-const log = [];
 function read() {
   return (
-    /* Keep the first
-       available value. */ log.push("read")
+    /*
+     * Default value
+     */ "ready"
   );
 }
-const value = read();
-export default [value, log];
+export default [read()];
