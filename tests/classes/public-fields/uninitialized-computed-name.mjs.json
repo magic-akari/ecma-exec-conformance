@@ -1,0 +1,13 @@
+{
+  "sources": [
+    "https://github.com/microsoft/TypeScript/issues/33857",
+    "https://github.com/microsoft/TypeScript/commit/1d5add528d0b72e81fa70f87ce27cdd0c05204ca"
+  ],
+  "topics": [
+    "transform"
+  ],
+  "features": [
+    "class-fields",
+    "computed-properties"
+  ]
+}

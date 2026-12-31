@@ -1,0 +1,14 @@
+{
+  "sources": [
+    "https://github.com/microsoft/TypeScript/issues/37791",
+    "https://github.com/microsoft/TypeScript/commit/841b1a5bc7461ef814bf0c96342b201409ba324d"
+  ],
+  "topics": [
+    "transform"
+  ],
+  "features": [
+    "private-fields",
+    "computed-properties",
+    "object-destructuring"
+  ]
+}

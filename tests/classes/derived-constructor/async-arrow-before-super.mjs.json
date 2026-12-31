@@ -1,0 +1,15 @@
+{
+  "sources": [
+    "https://github.com/evanw/esbuild/issues/4141",
+    "https://github.com/evanw/esbuild/pull/4142",
+    "https://github.com/evanw/esbuild/commit/7ed168403b7609f1e557feffb3922955c313070a"
+  ],
+  "topics": [
+    "transform"
+  ],
+  "features": [
+    "async-functions",
+    "arrow-functions",
+    "super"
+  ]
+}

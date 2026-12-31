@@ -1,0 +1,14 @@
+{
+  "sources": [
+    "https://github.com/oven-sh/bun/pull/50923",
+    "https://github.com/oven-sh/bun/commit/e8b2e840f42be5e2e7e4864cdaa6b88445c98995"
+  ],
+  "topics": [
+    "minify"
+  ],
+  "features": [
+    "computed-properties",
+    "classes",
+    "type-coercion"
+  ]
+}
