@@ -1,0 +1,15 @@
+{
+  "sources": [
+    "https://github.com/microsoft/TypeScript/issues/38430",
+    "https://github.com/microsoft/TypeScript/pull/38439",
+    "https://github.com/microsoft/TypeScript/commit/946abeadb053d0c0bce2ca00142b33432f2211ba"
+  ],
+  "topics": [
+    "transform"
+  ],
+  "features": [
+    "tagged-templates",
+    "invalid-escapes",
+    "shadowing"
+  ]
+}

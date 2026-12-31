@@ -1,0 +1,15 @@
+{
+  "sources": [
+    "https://github.com/evanw/esbuild/pull/3651",
+    "https://github.com/evanw/esbuild/commit/ac365374f9054493aa07530ae1fe8524d26cb617"
+  ],
+  "topics": [
+    "codegen",
+    "minify"
+  ],
+  "features": [
+    "object-literal",
+    "prototype-setter",
+    "shorthand-properties"
+  ]
+}

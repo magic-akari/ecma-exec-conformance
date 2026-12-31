@@ -1,0 +1,14 @@
+{
+  "sources": [
+    "https://github.com/terser/terser/issues/1676",
+    "https://github.com/terser/terser/commit/8a5b4781b27cdabbde8002bb57948e1a4c3e8853"
+  ],
+  "topics": [
+    "minify"
+  ],
+  "features": [
+    "computed-properties",
+    "object-literal",
+    "sequence-expression"
+  ]
+}

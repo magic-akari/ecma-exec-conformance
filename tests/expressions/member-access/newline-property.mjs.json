@@ -1,0 +1,13 @@
+{
+  "sources": [
+    "https://github.com/swc-project/swc/issues/12926",
+    "https://github.com/swc-project/swc/commit/025ca5cfff900c157194a31006b6de4877f4e84c"
+  ],
+  "topics": [
+    "minify"
+  ],
+  "features": [
+    "computed-properties",
+    "string-literals"
+  ]
+}

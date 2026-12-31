@@ -1,0 +1,13 @@
+{
+  "sources": [
+    "https://github.com/oven-sh/bun/issues/17961",
+    "https://github.com/oven-sh/bun/commit/96fa32bcc11b4cd2fe0200c30ec4d262a1812264"
+  ],
+  "topics": [
+    "codegen"
+  ],
+  "features": [
+    "string-literals",
+    "unicode"
+  ]
+}
