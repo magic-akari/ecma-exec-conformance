@@ -1,0 +1,14 @@
+{
+  "sources": [
+    "https://github.com/swc-project/swc/issues/7312",
+    "https://github.com/swc-project/swc/commit/66b5b110bf94259e0e0223224940bb8d0384e9b6"
+  ],
+  "topics": [
+    "transform"
+  ],
+  "features": [
+    "optional-chaining",
+    "call-expression",
+    "short-circuit"
+  ]
+}
