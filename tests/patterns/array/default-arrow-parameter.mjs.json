@@ -1,0 +1,14 @@
+{
+  "sources": [
+    "https://github.com/biomejs/biome/pull/13619",
+    "https://github.com/biomejs/biome/commit/0c059e0b648aef31fec2f57e378889d03ecbe8fb"
+  ],
+  "topics": [
+    "parser"
+  ],
+  "features": [
+    "array-destructuring",
+    "default-initializer",
+    "arrow-functions"
+  ]
+}

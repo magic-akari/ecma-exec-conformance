@@ -1,0 +1,14 @@
+{
+  "sources": [
+    "https://github.com/biomejs/biome/issues/9548",
+    "https://github.com/biomejs/biome/commit/d4e3d6e9241e3db7340dd3d236fcbd65c24f5673"
+  ],
+  "topics": [
+    "parser"
+  ],
+  "features": [
+    "conditional-expression",
+    "arrow-functions",
+    "computed-properties"
+  ]
+}
