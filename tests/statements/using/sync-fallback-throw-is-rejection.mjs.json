@@ -1,0 +1,16 @@
+{
+  "sources": [
+    "https://github.com/microsoft/TypeScript/issues/58077",
+    "https://github.com/microsoft/TypeScript/issues/58622",
+    "https://github.com/microsoft/TypeScript/commit/2a9e4b8aa24f93d32631a4d0d0cd6134dd390bef"
+  ],
+  "topics": [
+    "transform"
+  ],
+  "features": [
+    "explicit-resource-management",
+    "await-using",
+    "async-disposal",
+    "try-catch"
+  ]
+}
