@@ -1,0 +1,14 @@
+{
+  "sources": [
+    "https://github.com/swc-project/swc-ai-issues/issues/1030",
+    "https://github.com/swc-project/swc/commit/432dda111050c658e6b2cade25aee6ce8e8b9a0d"
+  ],
+  "topics": [
+    "minify"
+  ],
+  "features": [
+    "default-parameters",
+    "regular-expressions",
+    "string-methods"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "sources": [
+    "https://github.com/oven-sh/bun/issues/21137",
+    "https://github.com/oven-sh/bun/commit/1c363f0ad0e725edabaedd0cf60a489914c18d4b"
+  ],
+  "topics": [
+    "minify"
+  ],
+  "features": [
+    "sequence-expression",
+    "typeof"
+  ]
+}

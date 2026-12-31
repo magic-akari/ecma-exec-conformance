@@ -1,0 +1,14 @@
+{
+  "sources": [
+    "https://github.com/oven-sh/bun/pull/34254",
+    "https://github.com/oven-sh/bun/commit/8395f15b32b044566f8113de43c221878c21c57e"
+  ],
+  "topics": [
+    "transform",
+    "minify"
+  ],
+  "features": [
+    "static-fields",
+    "typeof"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "sources": [
+    "https://github.com/evanw/esbuild/issues/3125",
+    "https://github.com/evanw/esbuild/commit/25a396312d0db74f83bffc58e5ccdaab99ed7c09"
+  ],
+  "topics": [
+    "minify"
+  ],
+  "features": [
+    "block-scope",
+    "const",
+    "closures"
+  ]
+}
