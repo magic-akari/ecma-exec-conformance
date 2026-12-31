@@ -1,0 +1,14 @@
+{
+  "sources": [
+    "https://github.com/oven-sh/bun/pull/50921",
+    "https://github.com/oven-sh/bun/commit/3ac8f1409bca985b835df0b7008c403331790743"
+  ],
+  "topics": [
+    "minify"
+  ],
+  "features": [
+    "with-statement",
+    "getters",
+    "var-hoisting"
+  ]
+}

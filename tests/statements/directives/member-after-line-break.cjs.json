@@ -1,0 +1,13 @@
+{
+  "sources": [
+    "https://github.com/babel/babel/issues/10412"
+  ],
+  "topics": [
+    "parser"
+  ],
+  "features": [
+    "directives",
+    "automatic-semicolon-insertion",
+    "strict-mode"
+  ]
+}

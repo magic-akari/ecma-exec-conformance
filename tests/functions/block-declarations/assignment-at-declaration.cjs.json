@@ -1,0 +1,13 @@
+{
+  "sources": [
+    "https://github.com/oven-sh/bun/pull/50901",
+    "https://github.com/oven-sh/bun/commit/2af5bdfce96b03a9c33244c80c5138fbe29c6fbb"
+  ],
+  "topics": [
+    "transform"
+  ],
+  "features": [
+    "block-functions",
+    "annex-b"
+  ]
+}
