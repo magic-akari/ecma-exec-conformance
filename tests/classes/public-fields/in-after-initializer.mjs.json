@@ -1,0 +1,15 @@
+{
+  "sources": [
+    "https://github.com/prettier/prettier/issues/1875",
+    "https://github.com/biomejs/biome/pull/13613",
+    "https://github.com/biomejs/biome/blob/b5b2004a21365881eac301e63416d521dc042d4a/crates/biome_js_formatter/tests/specs/prettier/js/no-semi/class-2.js#L1-L4"
+  ],
+  "topics": [
+    "format"
+  ],
+  "features": [
+    "class-fields",
+    "automatic-semicolon-insertion",
+    "in-operator"
+  ]
+}
