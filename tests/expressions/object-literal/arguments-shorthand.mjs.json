@@ -1,0 +1,13 @@
+{
+  "sources": [
+    "https://github.com/babel/babel/issues/10411"
+  ],
+  "topics": [
+    "parser"
+  ],
+  "features": [
+    "shorthand-properties",
+    "arguments",
+    "strict-mode"
+  ]
+}

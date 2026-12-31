@@ -1,0 +1,13 @@
+{
+  "sources": [
+    "https://github.com/babel/babel/issues/8797"
+  ],
+  "topics": [
+    "parser"
+  ],
+  "features": [
+    "class-expression",
+    "division",
+    "automatic-semicolon-insertion"
+  ]
+}

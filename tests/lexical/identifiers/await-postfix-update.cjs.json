@@ -1,0 +1,13 @@
+{
+  "sources": [
+    "https://github.com/oven-sh/bun/pull/50896",
+    "https://github.com/oven-sh/bun/commit/2ceecf4fdfaaadd8eae4bca8fb59107f09e3b69d"
+  ],
+  "topics": [
+    "parser"
+  ],
+  "features": [
+    "contextual-keywords",
+    "update-expression"
+  ]
+}

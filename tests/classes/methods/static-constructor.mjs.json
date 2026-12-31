@@ -1,0 +1,13 @@
+{
+  "sources": [
+    "https://github.com/swc-project/swc/pull/12357",
+    "https://github.com/swc-project/swc/commit/98f718f99d42aaf11b3a8e162ed3b00bb7f8fdf3"
+  ],
+  "topics": [
+    "parser"
+  ],
+  "features": [
+    "static-methods",
+    "constructors"
+  ]
+}

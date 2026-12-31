@@ -1,0 +1,13 @@
+{
+  "sources": [
+    "https://github.com/swc-project/swc/issues/12753",
+    "https://github.com/swc-project/swc/commit/573388e682250fa5ac449ce76f8fc04db2eae1da"
+  ],
+  "topics": [
+    "parser"
+  ],
+  "features": [
+    "private-in-object",
+    "generators"
+  ]
+}
