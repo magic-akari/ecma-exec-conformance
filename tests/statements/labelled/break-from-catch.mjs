@@ -1,15 +1,18 @@
 function attempt(fail) {
-  done: {
-    try {
-      for (;;) {
-        if (fail) throw 0;
-        return "ok";
+  outer: {
+    retry: {
+      try {
+        while (true) {
+          if (fail) throw 0;
+          break outer;
+        }
+      } catch {
+        break retry;
       }
-    } catch {
-      break done;
     }
+    return "caught";
   }
-  return "caught";
+  return "ok";
 }
 
 export default [attempt(false), attempt(true)];

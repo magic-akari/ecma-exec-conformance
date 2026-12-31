@@ -2,7 +2,10 @@ const values = [];
 
 function record() {
   let entry;
-  values.push(entry ||= 7);
+  (target => {
+    target.ready = true;
+    values.push(target.ready);
+  })(entry ||= {});
 }
 
 record();

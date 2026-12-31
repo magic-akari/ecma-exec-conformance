@@ -10,6 +10,7 @@
   "features": [
     "async-functions",
     "arrow-functions",
-    "super"
+    "super",
+    "closures"
   ]
 }
