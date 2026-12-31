@@ -1,7 +1,12 @@
-function replace(value) {
-  "use strict";
-  arguments[0] = 9;
+function ordinary(value) {
+  value = 9;
   return [value, arguments[0]];
 }
 
-module.exports = replace(2);
+function strict(value) {
+  "use strict";
+  value = 9;
+  return [value, arguments[0]];
+}
+
+module.exports = [ordinary(2), strict(2)];
