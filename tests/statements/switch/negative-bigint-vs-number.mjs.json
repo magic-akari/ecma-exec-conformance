@@ -1,0 +1,14 @@
+{
+  "sources": [
+    "https://github.com/terser/terser/issues/1315",
+    "https://github.com/terser/terser/commit/e062dc8ddf661d560d8778a0e408cb5e78360fd8"
+  ],
+  "topics": [
+    "minify"
+  ],
+  "features": [
+    "switch",
+    "bigint",
+    "strict-equality"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "sources": [
+    "https://github.com/terser/terser/pull/1731",
+    "https://github.com/terser/terser/commit/707c978227009aa6948f2a1048aa59f5fdd5bc40"
+  ],
+  "topics": [
+    "minify"
+  ],
+  "features": [
+    "remainder",
+    "bigint",
+    "try-catch"
+  ]
+}

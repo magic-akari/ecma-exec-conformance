@@ -1,0 +1,13 @@
+{
+  "sources": [
+    "https://github.com/terser/terser/issues/546",
+    "https://github.com/terser/terser/commit/5f0555c5963a27b0594ac6c6bd4a0cae487e68b6"
+  ],
+  "topics": [
+    "minify"
+  ],
+  "features": [
+    "exponentiation",
+    "bigint"
+  ]
+}
