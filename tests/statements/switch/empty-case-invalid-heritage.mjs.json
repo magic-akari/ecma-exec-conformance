@@ -1,0 +1,13 @@
+{
+  "sources": [
+    "https://github.com/oven-sh/bun/pull/50890",
+    "https://github.com/oven-sh/bun/commit/f40fa1d7488131e1c8f7feba55dd1eaa4e2e3abd"
+  ],
+  "topics": [
+    "minify"
+  ],
+  "features": [
+    "switch",
+    "class-heritage"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "sources": [
+    "https://github.com/oven-sh/bun/pull/50920",
+    "https://github.com/oven-sh/bun/commit/7ce238de5a101f6077c25351e9ea9c2f13fb003f"
+  ],
+  "topics": [
+    "minify"
+  ],
+  "features": [
+    "logical-assignment",
+    "prototype-chain"
+  ]
+}

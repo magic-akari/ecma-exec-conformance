@@ -1,0 +1,14 @@
+{
+  "sources": [
+    "https://github.com/evanw/esbuild/issues/4065",
+    "https://github.com/evanw/esbuild/commit/da1de1bf77a65f06654b49878d9ec4747ddaa21f"
+  ],
+  "topics": [
+    "minify"
+  ],
+  "features": [
+    "bigint",
+    "bitwise-or",
+    "strict-equality"
+  ]
+}

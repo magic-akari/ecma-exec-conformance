@@ -1,0 +1,14 @@
+{
+  "sources": [
+    "https://github.com/evanw/esbuild/issues/4508",
+    "https://github.com/evanw/esbuild/commit/bb0639139096c97e8c30d2785fb3a4360e0db441"
+  ],
+  "topics": [
+    "transform",
+    "minify"
+  ],
+  "features": [
+    "logical-assignment",
+    "lexical-binding"
+  ]
+}
