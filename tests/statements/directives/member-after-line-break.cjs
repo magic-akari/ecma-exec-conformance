@@ -1,7 +1,8 @@
 function inspect() {
   "use strict"
-    .trim();
-  return this === undefined;
+    .length;
+  arguments = 7;
+  return arguments;
 }
 
 module.exports = [inspect()];

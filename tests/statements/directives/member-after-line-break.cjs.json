@@ -8,6 +8,7 @@
   "features": [
     "directives",
     "automatic-semicolon-insertion",
-    "strict-mode"
+    "strict-mode",
+    "arguments"
   ]
 }
