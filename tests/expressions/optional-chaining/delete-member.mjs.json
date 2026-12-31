@@ -1,0 +1,13 @@
+{
+  "sources": [
+    "https://github.com/microsoft/TypeScript/issues/35084",
+    "https://github.com/microsoft/TypeScript/commit/fce728e07fe0a4aa43ecc505419467cd09caacfd"
+  ],
+  "topics": [
+    "transform"
+  ],
+  "features": [
+    "optional-chaining",
+    "delete"
+  ]
+}
