@@ -1,0 +1,21 @@
+{
+  "sources": [
+    "https://github.com/swc-project/swc/issues/12084",
+    "https://github.com/vercel/next.js/issues/96254",
+    "https://github.com/swc-project/swc/commit/5b758ed173292dccf4d97d372a36a4086a820a7c"
+  ],
+  "topics": [
+    "transform"
+  ],
+  "features": [
+    "static-fields",
+    "arrow-functions",
+    "rest-parameters",
+    "this"
+  ],
+  "variants": [
+    {
+      "classFields": "assign"
+    }
+  ]
+}

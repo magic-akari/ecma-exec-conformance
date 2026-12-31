@@ -1,0 +1,16 @@
+{
+  "sources": [
+    "https://github.com/swc-project/swc/issues/8632",
+    "https://github.com/swc-project/swc/commit/e5d6de0ea9fbab0e36791f59b58d6d2c76809ea5"
+  ],
+  "topics": [
+    "transform"
+  ],
+  "features": [
+    "async-functions",
+    "destructuring-assignment",
+    "promises",
+    "method-calls",
+    "this"
+  ]
+}

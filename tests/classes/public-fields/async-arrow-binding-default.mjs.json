@@ -1,0 +1,23 @@
+{
+  "sources": [
+    "https://github.com/swc-project/swc/pull/11909",
+    "https://github.com/swc-project/swc/commit/68af779eff35120407a7147b3b60700c54db243c"
+  ],
+  "topics": [
+    "transform"
+  ],
+  "features": [
+    "derived-classes",
+    "class-fields",
+    "async-functions",
+    "arrow-functions",
+    "object-destructuring",
+    "default-initializer",
+    "this"
+  ],
+  "variants": [
+    {
+      "classFields": "assign"
+    }
+  ]
+}
