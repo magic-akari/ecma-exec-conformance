@@ -1,0 +1,13 @@
+{
+  "sources": [
+    "https://github.com/terser/terser/issues/1107",
+    "https://github.com/terser/terser/commit/627a4337a22df528442f693b4b3216abb2b6afae"
+  ],
+  "topics": [
+    "minify"
+  ],
+  "features": [
+    "try-finally",
+    "lexical-scope"
+  ]
+}

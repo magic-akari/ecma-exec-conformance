@@ -1,0 +1,14 @@
+{
+  "sources": [
+    "https://github.com/terser/terser/issues/1834"
+  ],
+  "topics": [
+    "minify"
+  ],
+  "features": [
+    "labelled-statement",
+    "continue",
+    "for-loop",
+    "sequence-expression"
+  ]
+}

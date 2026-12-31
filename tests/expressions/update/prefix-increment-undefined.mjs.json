@@ -1,0 +1,13 @@
+{
+  "sources": [
+    "https://github.com/terser/terser/issues/1775"
+  ],
+  "topics": [
+    "minify"
+  ],
+  "features": [
+    "update-expression",
+    "prefix-increment",
+    "let"
+  ]
+}

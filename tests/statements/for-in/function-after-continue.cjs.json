@@ -1,0 +1,14 @@
+{
+  "sources": [
+    "https://github.com/terser/terser/issues/833",
+    "https://github.com/terser/terser/commit/7093b3028ef4cda97bedb5beaff2edc1eea262e0"
+  ],
+  "topics": [
+    "minify"
+  ],
+  "features": [
+    "for-in",
+    "continue",
+    "block-functions"
+  ]
+}

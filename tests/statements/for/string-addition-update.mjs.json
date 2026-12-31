@@ -1,0 +1,13 @@
+{
+  "sources": [
+    "https://github.com/terser/terser/issues/155",
+    "https://github.com/terser/terser/commit/8f98ccf84d3a5df3ff0be03bf54273b0e5e0c492"
+  ],
+  "topics": [
+    "minify"
+  ],
+  "features": [
+    "for-loop",
+    "addition-assignment"
+  ]
+}
