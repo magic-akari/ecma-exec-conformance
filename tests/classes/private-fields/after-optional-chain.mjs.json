@@ -1,0 +1,14 @@
+{
+  "sources": [
+    "https://github.com/swc-project/swc/issues/7561",
+    "https://github.com/swc-project/swc/pull/7610"
+  ],
+  "topics": [
+    "transform"
+  ],
+  "features": [
+    "private-fields",
+    "optional-chaining",
+    "this"
+  ]
+}

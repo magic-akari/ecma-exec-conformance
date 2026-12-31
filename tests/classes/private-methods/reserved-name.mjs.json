@@ -1,0 +1,13 @@
+{
+  "sources": [
+    "https://github.com/swc-project/swc/issues/8948",
+    "https://github.com/swc-project/swc/pull/8949"
+  ],
+  "topics": [
+    "transform"
+  ],
+  "features": [
+    "private-methods",
+    "method-calls"
+  ]
+}

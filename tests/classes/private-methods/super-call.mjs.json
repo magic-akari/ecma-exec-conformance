@@ -1,0 +1,15 @@
+{
+  "sources": [
+    "https://github.com/evanw/esbuild/issues/2039",
+    "https://github.com/evanw/esbuild/commit/0a7ac6fb6d031882db1eb7532f3842fdd4ddf89b"
+  ],
+  "topics": [
+    "transform"
+  ],
+  "features": [
+    "private-methods",
+    "derived-classes",
+    "super",
+    "method-calls"
+  ]
+}

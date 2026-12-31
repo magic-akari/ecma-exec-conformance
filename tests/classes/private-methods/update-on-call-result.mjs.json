@@ -1,0 +1,14 @@
+{
+  "sources": [
+    "https://github.com/swc-project/swc/issues/12427",
+    "https://github.com/swc-project/swc/commit/c0e3fa13fd664634fc662087f3920e628c1a8001"
+  ],
+  "topics": [
+    "transform"
+  ],
+  "features": [
+    "private-methods",
+    "update-expression",
+    "logical-assignment"
+  ]
+}
