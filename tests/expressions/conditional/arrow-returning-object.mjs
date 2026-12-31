@@ -1,5 +1,10 @@
 function make(enabled) {
   const key = "value";
-  return enabled ? n => ({ [key]: n }) : n => ({ value: -n });
+  const values = [3];
+  const wrap = n => ({ value: -n });
+  const select = enabled
+    ? i => ({ [key]: i })
+    : i => wrap(values[i]);
+  return select;
 }
-export default [make(true)(3).value, make(false)(3).value];
+export default [make(true)(2).value, make(false)(0).value];

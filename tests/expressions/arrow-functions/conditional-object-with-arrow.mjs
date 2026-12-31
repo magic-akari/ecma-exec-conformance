@@ -1,4 +1,9 @@
-const make = data => ({
-  rule: "x" in data ? data.x : { apply: (value) => value + 1 },
+const register = ({ run }) => run;
+const normalize = register({
+  run: ({ data }) => ({
+    value: "error" in data ? data : { rows: data.rows.map((row) => ({ id: row.id })) },
+  }),
 });
-export default [make({}).rule.apply(3), make({ x: 2 }).rule];
+const result = normalize({ data: { rows: [{ id: 3 }] } });
+const failure = normalize({ data: { error: 2 } });
+export default [result.value.rows[0].id, failure.value.error];
