@@ -1,0 +1,20 @@
+{
+  "sources": [
+    "https://github.com/swc-project/swc/issues/11931",
+    "https://github.com/swc-project/swc/commit/fb5afa22796439b41a0b261b6a4823cab0dcc8df"
+  ],
+  "topics": [
+    "transform"
+  ],
+  "features": [
+    "private-in-object",
+    "private-fields",
+    "derived-classes",
+    "constructors"
+  ],
+  "variants": [
+    {
+      "classFields": "assign"
+    }
+  ]
+}
