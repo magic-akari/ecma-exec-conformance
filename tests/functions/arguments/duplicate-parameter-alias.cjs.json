@@ -1,5 +1,6 @@
 {
   "sources": [
+    "https://github.com/terser/terser/pull/63",
     "https://github.com/terser/terser/commit/6ccab387560c68507c1527b6bea413dcf79b2e6e"
   ],
   "topics": [
