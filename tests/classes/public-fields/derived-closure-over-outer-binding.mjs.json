@@ -11,5 +11,10 @@
     "derived-classes",
     "lexical-scope",
     "arrow-functions"
+  ],
+  "variants": [
+    {
+      "classFields": "assign"
+    }
   ]
 }

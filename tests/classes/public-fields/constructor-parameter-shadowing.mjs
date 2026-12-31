@@ -1,7 +1,9 @@
-const seed = 1;
+function seed() {
+  return 1;
+}
 
 class Counter {
-  initial = seed;
+  initial = seed();
 
   constructor(seed) {
     this.current = seed;

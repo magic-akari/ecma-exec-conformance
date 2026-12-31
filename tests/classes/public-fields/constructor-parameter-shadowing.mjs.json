@@ -9,5 +9,10 @@
   "features": [
     "class-fields",
     "parameter-shadowing"
+  ],
+  "variants": [
+    {
+      "classFields": "assign"
+    }
   ]
 }

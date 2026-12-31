@@ -1,13 +1,13 @@
-const label = "outer";
+let label = ["outer"];
 class Base {}
 
 class Entry extends Base {
-  read = () => label;
+  read = () => label[0];
 
   constructor() {
     super();
-    const label = "inner";
-    this.current = label;
+    const label = ["inner"];
+    this.current = label[0];
   }
 }
 
