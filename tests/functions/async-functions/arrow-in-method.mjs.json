@@ -1,0 +1,16 @@
+{
+  "sources": [
+    "https://github.com/swc-project/swc/issues/1341",
+    "https://github.com/swc-project/swc/pull/1353"
+  ],
+  "topics": [
+    "transform"
+  ],
+  "features": [
+    "async-functions",
+    "arrow-functions",
+    "this",
+    "class-fields",
+    "try-catch"
+  ]
+}
