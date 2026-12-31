@@ -1,0 +1,15 @@
+{
+  "sources": [
+    "https://github.com/babel/babel/pull/18339",
+    "https://github.com/babel/babel/commit/bd8b08b7a66a1d863487ecdb4e87da8e95848154"
+  ],
+  "topics": [
+    "transform"
+  ],
+  "features": [
+    "for-await-of",
+    "sync-iterator",
+    "iterator-close",
+    "promise-rejection"
+  ]
+}

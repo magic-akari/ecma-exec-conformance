@@ -1,0 +1,15 @@
+{
+  "sources": [
+    "https://github.com/babel/babel/issues/18282",
+    "https://github.com/babel/babel/commit/3cf71caa7b060d211a84bd79a41e733374745322"
+  ],
+  "topics": [
+    "transform"
+  ],
+  "features": [
+    "async-generators",
+    "yield-star",
+    "sync-iterator",
+    "throw"
+  ]
+}

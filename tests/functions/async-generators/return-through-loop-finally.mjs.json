@@ -1,0 +1,15 @@
+{
+  "sources": [
+    "https://github.com/babel/babel/issues/18683",
+    "https://github.com/babel/babel/commit/4a3c436f1b2d9b3be6c2e4ccb3b86231a84d81b0"
+  ],
+  "topics": [
+    "transform"
+  ],
+  "features": [
+    "async-generators",
+    "closures",
+    "try-finally",
+    "await"
+  ]
+}

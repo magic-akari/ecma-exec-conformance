@@ -1,0 +1,14 @@
+{
+  "sources": [
+    "https://github.com/babel/babel/pull/18863",
+    "https://github.com/babel/babel/commit/8c91b34b1529cad3b2c9307099135d8f788c928f"
+  ],
+  "topics": [
+    "transform"
+  ],
+  "features": [
+    "for-of",
+    "iterator-close",
+    "break"
+  ]
+}
