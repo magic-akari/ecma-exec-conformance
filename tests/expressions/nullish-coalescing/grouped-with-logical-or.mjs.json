@@ -1,10 +1,10 @@
 {
   "sources": [
-    "https://github.com/microsoft/TypeScript/issues/62307",
-    "https://github.com/microsoft/TypeScript/commit/4f94cb2aa4ddea1a18af210a0ff4d8cd88d60cba"
+    "https://github.com/swc-project/swc/issues/1493",
+    "https://github.com/swc-project/swc/commit/b7eb1f91543d7e7e1c4977ba415dfee829d7a16b"
   ],
   "topics": [
-    "codegen"
+    "transform"
   ],
   "features": [
     "nullish-coalescing",
