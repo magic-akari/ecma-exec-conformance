@@ -1,0 +1,15 @@
+{
+  "sources": [
+    "https://github.com/swc-project/swc/issues/12694",
+    "https://github.com/swc-project/swc/commit/51b551aab52a7e945fdb07841aa110d5c3962545"
+  ],
+  "topics": [
+    "minify"
+  ],
+  "features": [
+    "for-loop",
+    "closures",
+    "var-declarations",
+    "try-catch"
+  ]
+}
