@@ -1,0 +1,14 @@
+{
+  "sources": [
+    "https://github.com/oven-sh/bun/pull/41828",
+    "https://github.com/oven-sh/bun/commit/8940b0eec723ac85af4810d3b066188cfe5e04a6"
+  ],
+  "topics": [
+    "minify"
+  ],
+  "features": [
+    "array-constructor",
+    "argument-spread",
+    "array-holes"
+  ]
+}

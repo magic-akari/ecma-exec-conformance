@@ -1,0 +1,15 @@
+{
+  "sources": [
+    "https://github.com/oven-sh/bun/pull/34823",
+    "https://github.com/oven-sh/bun/commit/76824e9c15af35e24d8a7333794dfe988bd710f3"
+  ],
+  "topics": [
+    "transform",
+    "minify"
+  ],
+  "features": [
+    "logical-not",
+    "bigint",
+    "numeric-literal"
+  ]
+}

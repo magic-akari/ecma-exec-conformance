@@ -1,0 +1,14 @@
+{
+  "sources": [
+    "https://github.com/oven-sh/bun/pull/36730",
+    "https://github.com/oven-sh/bun/commit/d76edcf7e6986dadd46fc92599a8926f17298d31"
+  ],
+  "topics": [
+    "minify"
+  ],
+  "features": [
+    "assignment-expression",
+    "array-literals",
+    "member-access"
+  ]
+}
