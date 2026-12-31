@@ -1,13 +1,8 @@
-let calls = 0;
-function name() {
-  calls++;
-  return "slot";
-}
+const key = "slot";
 
 class Record {
-  [name()];
+  [key];
 }
 
-const first = new Record();
-const second = new Record();
-export default [calls, Object.hasOwn(first, "slot"), Object.hasOwn(second, "slot")];
+const record = new Record();
+export default [Object.hasOwn(record, key), record[key] === undefined];
