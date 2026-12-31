@@ -1,0 +1,13 @@
+{
+  "sources": [
+    "https://github.com/babel/babel/issues/9722",
+    "https://github.com/babel/babel/commit/bf94bb9d4353793fc7e9e14aa61a7f7bc593bc08"
+  ],
+  "topics": [
+    "transform"
+  ],
+  "features": [
+    "regular-expressions",
+    "named-capture-groups"
+  ]
+}

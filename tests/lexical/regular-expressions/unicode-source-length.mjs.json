@@ -1,0 +1,12 @@
+{
+  "sources": [
+    "https://github.com/oven-sh/bun/issues/30563"
+  ],
+  "topics": [
+    "codegen"
+  ],
+  "features": [
+    "regular-expressions",
+    "unicode"
+  ]
+}
