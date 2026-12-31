@@ -9,8 +9,10 @@
   ],
   "features": [
     "class-fields",
+    "static-fields",
     "async-functions",
     "arrow-functions",
+    "super",
     "this"
   ]
 }
