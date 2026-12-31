@@ -1,0 +1,14 @@
+{
+  "sources": [
+    "https://github.com/swc-project/swc/issues/12219",
+    "https://github.com/swc-project/swc/commit/4a73df199f6205e7c9cd2a217cdd0a95a7b52053"
+  ],
+  "topics": [
+    "minify"
+  ],
+  "features": [
+    "regular-expressions",
+    "rest-parameters",
+    "closures"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "sources": [
+    "https://github.com/swc-project/swc-ai-issues/issues/255"
+  ],
+  "topics": [
+    "minify"
+  ],
+  "features": [
+    "regular-expressions",
+    "regexp-flags",
+    "template-literals"
+  ]
+}
