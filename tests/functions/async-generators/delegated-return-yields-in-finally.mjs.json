@@ -1,0 +1,14 @@
+{
+  "sources": [
+    "https://github.com/microsoft/TypeScript/issues/45400",
+    "https://github.com/microsoft/TypeScript/commit/dfc1242aafadfaab9bb8df63ced06e87e1ab8fd8"
+  ],
+  "topics": [
+    "transform"
+  ],
+  "features": [
+    "async-generators",
+    "yield-star",
+    "try-finally"
+  ]
+}

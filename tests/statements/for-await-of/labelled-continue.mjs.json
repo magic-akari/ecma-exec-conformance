@@ -1,0 +1,14 @@
+{
+  "sources": [
+    "https://github.com/microsoft/TypeScript/issues/21363",
+    "https://github.com/microsoft/TypeScript/commit/5698a6ab52d50f25f912bebe012ea8e99c28cc0e"
+  ],
+  "topics": [
+    "transform"
+  ],
+  "features": [
+    "for-await-of",
+    "labelled-statement",
+    "continue"
+  ]
+}

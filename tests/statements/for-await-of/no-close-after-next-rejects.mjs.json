@@ -1,0 +1,14 @@
+{
+  "sources": [
+    "https://github.com/microsoft/TypeScript/issues/50525",
+    "https://github.com/microsoft/TypeScript/commit/5cfb3a2fe344a5350734305193e6cc99516285ca"
+  ],
+  "topics": [
+    "transform"
+  ],
+  "features": [
+    "for-await-of",
+    "async-iteration",
+    "iterator-close"
+  ]
+}
