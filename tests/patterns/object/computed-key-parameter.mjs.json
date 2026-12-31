@@ -9,6 +9,6 @@
   "features": [
     "object-destructuring",
     "computed-properties",
-    "arrow-functions"
+    "function-expressions"
   ]
 }

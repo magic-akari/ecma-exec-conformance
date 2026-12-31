@@ -8,6 +8,7 @@
   ],
   "features": [
     "delete",
-    "sequence-expression"
+    "sequence-expression",
+    "getters"
   ]
 }
