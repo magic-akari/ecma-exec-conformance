@@ -1,0 +1,16 @@
+{
+  "sources": [
+    "https://github.com/swc-project/swc/issues/2163",
+    "https://github.com/swc-project/swc/commit/97514a754986eaf3a227cab95640327534aa183f"
+  ],
+  "topics": [
+    "transform",
+    "codegen"
+  ],
+  "features": [
+    "arrow-functions",
+    "destructuring-assignment",
+    "call-expression",
+    "evaluation-order"
+  ]
+}
