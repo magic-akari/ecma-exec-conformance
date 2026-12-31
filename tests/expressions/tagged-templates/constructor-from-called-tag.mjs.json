@@ -1,5 +1,7 @@
 {
   "sources": [
+    "https://github.com/babel/babel/issues/18045",
+    "https://github.com/babel/babel/commit/c43ea9bbd9f53bfcb918f88e145ccda2cd230eab",
     "https://github.com/terser/terser/issues/1691",
     "https://github.com/terser/terser/commit/af7bdce160aa532f15b2c20c4cabe9835aef3bd6"
   ],

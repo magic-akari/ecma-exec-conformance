@@ -1,0 +1,14 @@
+{
+  "sources": [
+    "https://github.com/evanw/esbuild/issues/4477",
+    "https://github.com/evanw/esbuild/commit/e0755b46922195b1b340e3d6f84d11eb7c10a3b6"
+  ],
+  "topics": [
+    "codegen"
+  ],
+  "features": [
+    "new-expression",
+    "new-target",
+    "tagged-templates"
+  ]
+}

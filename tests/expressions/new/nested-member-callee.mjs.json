@@ -1,0 +1,13 @@
+{
+  "sources": [
+    "https://github.com/babel/babel/issues/3876"
+  ],
+  "topics": [
+    "codegen"
+  ],
+  "features": [
+    "new-expression",
+    "member-access",
+    "new-target"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "sources": [
+    "https://github.com/biomejs/biome/pull/12745",
+    "https://github.com/biomejs/biome/commit/86be8b84db6218cb3d89c0cfabc4f97388d9beb5"
+  ],
+  "topics": [
+    "format"
+  ],
+  "features": [
+    "optional-chaining",
+    "tagged-templates"
+  ]
+}
