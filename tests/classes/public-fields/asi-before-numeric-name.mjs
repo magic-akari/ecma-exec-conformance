@@ -1,6 +1,6 @@
 class Slots {
-  7
   label
+  7
 }
 
 export default Object.keys(new Slots());
