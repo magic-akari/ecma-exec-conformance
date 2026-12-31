@@ -1,0 +1,14 @@
+{
+  "sources": [
+    "https://github.com/babel/babel/issues/18361",
+    "https://github.com/babel/babel/commit/0372f7f125a480ede1aa47b9a008f807b3d35489"
+  ],
+  "topics": [
+    "transform"
+  ],
+  "features": [
+    "generators",
+    "member-access",
+    "call-receiver"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "sources": [
+    "https://github.com/babel/babel/issues/17425",
+    "https://github.com/babel/babel/commit/846742cac310c1679b64f1ab7118e143216af61f"
+  ],
+  "topics": [
+    "transform"
+  ],
+  "features": [
+    "async-functions",
+    "try-catch",
+    "throw"
+  ]
+}

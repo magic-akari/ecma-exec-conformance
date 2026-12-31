@@ -1,0 +1,14 @@
+{
+  "sources": [
+    "https://github.com/babel/babel/issues/18360",
+    "https://github.com/babel/babel/commit/a67adecd958da56f446b8a7fa4befca4eb7180ca"
+  ],
+  "topics": [
+    "transform"
+  ],
+  "features": [
+    "template-literals",
+    "await",
+    "to-primitive"
+  ]
+}

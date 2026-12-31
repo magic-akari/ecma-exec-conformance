@@ -1,0 +1,14 @@
+{
+  "sources": [
+    "https://github.com/babel/babel/issues/18582",
+    "https://github.com/babel/babel/commit/717672c9932e3dbf137193ea685a00d696ce7a97"
+  ],
+  "topics": [
+    "transform"
+  ],
+  "features": [
+    "generators",
+    "catch-binding",
+    "var-hoisting"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "sources": [
+    "https://github.com/babel/babel/issues/18530",
+    "https://github.com/babel/babel/commit/2fede972fa6c21a6d71c46db9096c170b0c6b323"
+  ],
+  "topics": [
+    "transform"
+  ],
+  "features": [
+    "generators",
+    "break",
+    "try-finally"
+  ]
+}
