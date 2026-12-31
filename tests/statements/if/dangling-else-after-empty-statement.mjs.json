@@ -1,0 +1,16 @@
+{
+  "sources": [
+    "https://github.com/prettier/prettier/pull/15076",
+    "https://github.com/biomejs/biome/pull/13613",
+    "https://github.com/prettier/prettier/commit/29854ca8dafb9a56623c8fa25778d5dd57966f24",
+    "https://github.com/biomejs/biome/blob/9a64530bf448418e712c93016b2d64d9a59cdf9f/crates/biome_js_formatter/tests/specs/prettier/js/if-statement/expr_and_same_line_comments.js#L34-L35"
+  ],
+  "topics": [
+    "format"
+  ],
+  "features": [
+    "if-statement",
+    "empty-statement",
+    "block-comments"
+  ]
+}

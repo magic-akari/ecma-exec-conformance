@@ -1,0 +1,15 @@
+{
+  "sources": [
+    "https://github.com/rome/tools/issues/2395",
+    "https://github.com/rome/tools/issues/2395#issuecomment-1097032604",
+    "https://github.com/biomejs/biome/commit/849e0af4528900fd66ea0390cd993a1a3a8bb8b9"
+  ],
+  "topics": [
+    "parser"
+  ],
+  "features": [
+    "for-loop",
+    "sequence-expression",
+    "in-operator"
+  ]
+}

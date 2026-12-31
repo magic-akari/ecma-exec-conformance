@@ -1,0 +1,17 @@
+{
+  "sources": [
+    "https://github.com/prettier/prettier/issues/919",
+    "https://github.com/prettier/prettier/pull/921",
+    "https://github.com/prettier/prettier/commit/1b6ddf9a7f923add76ef4f66b319ffefcaa04d8b",
+    "https://github.com/biomejs/biome/blob/9a64530bf448418e712c93016b2d64d9a59cdf9f/crates/biome_js_formatter/tests/specs/prettier/js/arrow-function/arrow_function_expression.js#L12"
+  ],
+  "topics": [
+    "format"
+  ],
+  "features": [
+    "arrow-functions",
+    "logical-and",
+    "object-literal",
+    "parentheses"
+  ]
+}

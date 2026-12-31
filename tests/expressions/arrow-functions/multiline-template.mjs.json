@@ -1,0 +1,13 @@
+{
+  "sources": [
+    "https://github.com/biomejs/biome/issues/1428",
+    "https://github.com/biomejs/biome/commit/01ada2e0a543392cb70c71ecd10b0aa94091b6a3"
+  ],
+  "topics": [
+    "format"
+  ],
+  "features": [
+    "arrow-functions",
+    "template-literals"
+  ]
+}

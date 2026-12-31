@@ -1,0 +1,15 @@
+{
+  "sources": [
+    "https://github.com/rome/tools/issues/2448",
+    "https://github.com/rome/tools/issues/2448#issuecomment-1099200711",
+    "https://github.com/biomejs/biome/commit/8be953afe295407f181f7030002d71ecabe837fd"
+  ],
+  "topics": [
+    "format"
+  ],
+  "features": [
+    "do-while",
+    "empty-statement",
+    "computed-properties"
+  ]
+}
