@@ -1,0 +1,14 @@
+{
+  "sources": [
+    "https://github.com/evanw/esbuild/issues/573",
+    "https://github.com/evanw/esbuild/commit/9f5e37ed0f7c40d71e1715345cd9db41337f334a"
+  ],
+  "topics": [
+    "transform"
+  ],
+  "features": [
+    "optional-chaining",
+    "optional-call",
+    "call-receiver"
+  ]
+}

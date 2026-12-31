@@ -1,0 +1,14 @@
+{
+  "sources": [
+    "https://github.com/swc-project/swc/issues/6346",
+    "https://github.com/swc-project/swc/pull/6461"
+  ],
+  "topics": [
+    "transform"
+  ],
+  "features": [
+    "optional-chaining",
+    "optional-call",
+    "call-receiver"
+  ]
+}

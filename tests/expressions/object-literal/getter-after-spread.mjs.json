@@ -1,0 +1,16 @@
+{
+  "sources": [
+    "https://github.com/swc-project/swc/issues/4631",
+    "https://github.com/swc-project/swc/pull/4754",
+    "https://github.com/evanw/esbuild/issues/1259",
+    "https://github.com/evanw/esbuild/commit/87c6b662ea84d847b4a08276471a72478e25b623"
+  ],
+  "topics": [
+    "transform"
+  ],
+  "features": [
+    "object-literal",
+    "object-spread",
+    "getters"
+  ]
+}
