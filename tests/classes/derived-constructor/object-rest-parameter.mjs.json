@@ -1,0 +1,21 @@
+{
+  "sources": [
+    "https://github.com/evanw/esbuild/issues/678",
+    "https://github.com/evanw/esbuild/commit/a6c4a039f5460e019903c558681285866c0356d9"
+  ],
+  "topics": [
+    "transform"
+  ],
+  "features": [
+    "derived-constructor",
+    "object-rest",
+    "class-fields",
+    "super",
+    "default-initializer"
+  ],
+  "variants": [
+    {
+      "classFields": "assign"
+    }
+  ]
+}

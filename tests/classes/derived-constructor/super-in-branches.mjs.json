@@ -1,0 +1,22 @@
+{
+  "sources": [
+    "https://github.com/evanw/esbuild/issues/2134",
+    "https://github.com/evanw/esbuild/commit/5447e9dd581c24c74c6689799433fe9f2a8b78e1"
+  ],
+  "topics": [
+    "transform"
+  ],
+  "features": [
+    "derived-constructor",
+    "rest-parameters",
+    "argument-spread",
+    "super",
+    "class-fields",
+    "if-statement"
+  ],
+  "variants": [
+    {
+      "classFields": "assign"
+    }
+  ]
+}

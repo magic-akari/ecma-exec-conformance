@@ -1,0 +1,21 @@
+{
+  "sources": [
+    "https://github.com/swc-project/swc/issues/11422",
+    "https://github.com/swc-project/swc/commit/f2bdaf27d869a6d54a3dd47cd47e63c5b39a4d5c"
+  ],
+  "topics": [
+    "transform"
+  ],
+  "features": [
+    "derived-classes",
+    "class-fields",
+    "async-functions",
+    "arrow-functions",
+    "this"
+  ],
+  "variants": [
+    {
+      "classFields": "assign"
+    }
+  ]
+}
