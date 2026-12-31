@@ -1,0 +1,13 @@
+{
+  "sources": [
+    "https://github.com/oven-sh/bun/issues/18115"
+  ],
+  "topics": [
+    "codegen"
+  ],
+  "features": [
+    "tagged-templates",
+    "unicode",
+    "for-of"
+  ]
+}

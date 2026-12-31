@@ -1,0 +1,15 @@
+{
+  "sources": [
+    "https://github.com/biomejs/biome/pull/4570",
+    "https://github.com/rome/tools/pull/1985",
+    "https://github.com/biomejs/biome/commit/64222927caa9705c5ce8762fc14b66f0436232a3",
+    "https://github.com/biomejs/biome/blob/f9868cf6c650f5c3a3f468b2ab62656b76eac7d7/crates/biome_js_parser/tests/js_test_suite/ok/unicode_escape_in_tagged_template.js#L2"
+  ],
+  "topics": [
+    "parser"
+  ],
+  "features": [
+    "tagged-templates",
+    "unicode-escapes"
+  ]
+}

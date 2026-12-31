@@ -1,0 +1,13 @@
+{
+  "sources": [
+    "https://github.com/swc-project/swc/issues/9184",
+    "https://github.com/swc-project/swc/commit/6ddbfa04db63bf3afbdec5d47f5bdbf7c7ea222f"
+  ],
+  "topics": [
+    "minify"
+  ],
+  "features": [
+    "template-literals",
+    "string-escapes"
+  ]
+}
