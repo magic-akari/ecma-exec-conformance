@@ -1,0 +1,12 @@
+{
+  "sources": [
+    "https://github.com/babel/babel/issues/18210"
+  ],
+  "topics": [
+    "transform"
+  ],
+  "features": [
+    "object-destructuring",
+    "empty-pattern"
+  ]
+}

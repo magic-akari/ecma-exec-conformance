@@ -1,0 +1,12 @@
+{
+  "sources": [
+    "https://github.com/babel/babel/issues/18531"
+  ],
+  "topics": [
+    "transform"
+  ],
+  "features": [
+    "argument-spread",
+    "evaluation-order"
+  ]
+}

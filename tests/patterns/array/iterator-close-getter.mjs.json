@@ -1,0 +1,13 @@
+{
+  "sources": [
+    "https://github.com/babel/babel/issues/18346"
+  ],
+  "topics": [
+    "transform"
+  ],
+  "features": [
+    "array-destructuring",
+    "iterator-close",
+    "getters"
+  ]
+}
