@@ -1,0 +1,14 @@
+{
+  "sources": [
+    "https://github.com/evanw/esbuild/issues/1066",
+    "https://github.com/evanw/esbuild/commit/842e0a60b681afdda96dda1b4ccd3dccfc2e525c"
+  ],
+  "topics": [
+    "transform"
+  ],
+  "features": [
+    "destructuring-assignment",
+    "private-fields",
+    "default-initializer"
+  ]
+}

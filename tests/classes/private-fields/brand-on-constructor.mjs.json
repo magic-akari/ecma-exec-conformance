@@ -1,0 +1,12 @@
+{
+  "sources": [
+    "https://github.com/swc-project/swc/commit/6a42cff43cb95fe2d2d614bae2896d57066537a5"
+  ],
+  "topics": [
+    "transform"
+  ],
+  "features": [
+    "private-in-object",
+    "private-fields"
+  ]
+}
