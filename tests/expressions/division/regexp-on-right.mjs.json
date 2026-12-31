@@ -1,0 +1,13 @@
+{
+  "sources": [
+    "https://github.com/swc-project/swc/issues/12530",
+    "https://github.com/swc-project/swc/commit/dddf7168a086ab1b98461071a1fa63215a08e8ab"
+  ],
+  "topics": [
+    "codegen"
+  ],
+  "features": [
+    "division",
+    "regular-expressions"
+  ]
+}

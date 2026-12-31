@@ -1,0 +1,13 @@
+{
+  "sources": [
+    "https://github.com/swc-project/swc/issues/10978",
+    "https://github.com/swc-project/swc/commit/845512c67819cd37bb25601d34bd5b1ac79afca3"
+  ],
+  "topics": [
+    "codegen"
+  ],
+  "features": [
+    "unicode-escapes",
+    "string-literals"
+  ]
+}

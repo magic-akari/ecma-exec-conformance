@@ -1,0 +1,14 @@
+{
+  "sources": [
+    "https://github.com/swc-project/swc/issues/5289",
+    "https://github.com/swc-project/swc/commit/daac26bcfbc48a732d4b1b831a0f54518401f63b"
+  ],
+  "topics": [
+    "codegen"
+  ],
+  "features": [
+    "class-fields",
+    "generators",
+    "computed-properties"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "sources": [
+    "https://github.com/swc-project/swc/issues/3428",
+    "https://github.com/swc-project/swc/commit/ea8dfd872ced8e264ad3d6da7f07c0043dacfb27"
+  ],
+  "topics": [
+    "codegen"
+  ],
+  "features": [
+    "numeric-literal",
+    "member-access"
+  ]
+}
