@@ -1,12 +1,12 @@
-const marker = "outer";
+var marker = 4;
 
-function inspect() {
-  const before = typeof marker;
-  switch (1) {
+(function () {
+  marker++;
+  marker.toString();
+  switch (null) {
     default:
       var marker;
   }
-  return before;
-}
+})();
 
-export default [inspect()];
+export default [marker];

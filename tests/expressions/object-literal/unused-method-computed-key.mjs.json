@@ -9,6 +9,6 @@
   "features": [
     "computed-properties",
     "object-literal",
-    "sequence-expression"
+    "member-access"
   ]
 }

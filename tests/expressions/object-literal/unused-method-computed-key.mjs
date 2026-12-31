@@ -1,9 +1,14 @@
+const names = { start: "start", finish: "finish" };
 const events = [];
-const key = "ready";
 const handlers = {
-  [(events.push("key"), key)]() {
-    events.push("called");
+  [names.start]() { events.push("start"); },
+  [names.finish]() { events.push("finish"); },
+};
+const api = {
+  read() {
+    events.push("read");
+    return events;
   },
 };
 
-export default events;
+export default api.read();
