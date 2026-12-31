@@ -1,8 +1,8 @@
-const key = 4;
+const scale = value => value * 2;
 
-function read(value = key) {
-  const key = value + 1;
-  return key;
+function read(apply = scale) {
+  const scale = apply(4);
+  return scale;
 }
 
-export default [read(), read(7)];
+export default [read()];
