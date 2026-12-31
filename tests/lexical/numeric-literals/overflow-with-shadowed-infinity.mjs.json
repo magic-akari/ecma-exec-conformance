@@ -1,0 +1,14 @@
+{
+  "sources": [
+    "https://github.com/terser/terser/issues/1661",
+    "https://github.com/terser/terser/commit/8392f62fe8807411324528dcb06a9b854aa4696c"
+  ],
+  "topics": [
+    "parser",
+    "codegen"
+  ],
+  "features": [
+    "numeric-literal",
+    "lexical-scope"
+  ]
+}

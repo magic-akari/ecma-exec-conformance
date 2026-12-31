@@ -1,0 +1,12 @@
+{
+  "sources": [
+    "https://github.com/swc-project/swc/pull/12370",
+    "https://github.com/swc-project/swc/commit/7636d01be520c245d70323e8a9adb762fb9305ce"
+  ],
+  "topics": [
+    "parser"
+  ],
+  "features": [
+    "legacy-octal-literals"
+  ]
+}

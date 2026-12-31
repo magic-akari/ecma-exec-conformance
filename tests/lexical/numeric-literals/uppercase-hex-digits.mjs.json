@@ -1,0 +1,13 @@
+{
+  "sources": [
+    "https://github.com/swc-project/swc/issues/10724",
+    "https://github.com/swc-project/swc/commit/ead62560b028f74feee506484233de2763ed3378"
+  ],
+  "topics": [
+    "parser"
+  ],
+  "features": [
+    "hexadecimal-literals",
+    "numeric-separators"
+  ]
+}

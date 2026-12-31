@@ -1,0 +1,14 @@
+{
+  "sources": [
+    "https://github.com/evanw/esbuild/issues/3169",
+    "https://github.com/evanw/esbuild/commit/5eb8f039828af97e3f8c567d621d96b26afe4d4e"
+  ],
+  "topics": [
+    "codegen",
+    "minify"
+  ],
+  "features": [
+    "computed-properties",
+    "static-fields"
+  ]
+}
