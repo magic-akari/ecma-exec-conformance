@@ -1,0 +1,13 @@
+{
+  "sources": [
+    "https://github.com/microsoft/TypeScript/issues/39181",
+    "https://github.com/microsoft/TypeScript/commit/8becdf2b40eff9c80b3c399c46cd49a388d9433e"
+  ],
+  "topics": [
+    "transform"
+  ],
+  "features": [
+    "object-rest",
+    "destructuring-assignment"
+  ]
+}
