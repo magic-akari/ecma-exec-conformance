@@ -4,7 +4,8 @@
     "https://github.com/evanw/esbuild/commit/5eb8f039828af97e3f8c567d621d96b26afe4d4e"
   ],
   "topics": [
-    "codegen"
+    "codegen",
+    "minify"
   ],
   "features": [
     "computed-properties",
