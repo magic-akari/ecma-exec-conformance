@@ -1,0 +1,15 @@
+{
+  "sources": [
+    "https://github.com/rome/tools/pull/3702",
+    "https://github.com/biomejs/biome/commit/cb9cd5c3fa1829b34b8cdf4be13a8d6165a3e2ff",
+    "https://github.com/biomejs/biome/blob/9a64530bf448418e712c93016b2d64d9a59cdf9f/crates/biome_js_formatter/tests/specs/js/module/no-semi/class.js#L11-L14"
+  ],
+  "topics": [
+    "format"
+  ],
+  "features": [
+    "class-fields",
+    "automatic-semicolon-insertion",
+    "getters"
+  ]
+}
