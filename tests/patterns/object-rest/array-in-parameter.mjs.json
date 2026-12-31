@@ -1,0 +1,14 @@
+{
+  "sources": [
+    "https://github.com/swc-project/swc/issues/6029",
+    "https://github.com/swc-project/swc/pull/6035"
+  ],
+  "topics": [
+    "transform"
+  ],
+  "features": [
+    "object-rest",
+    "array-destructuring",
+    "object-destructuring"
+  ]
+}

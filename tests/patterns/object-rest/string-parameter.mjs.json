@@ -1,0 +1,14 @@
+{
+  "sources": [
+    "https://github.com/swc-project/swc/issues/11570",
+    "https://github.com/swc-project/swc/commit/4f35904ebfc7d924b75635af4166dd8e2b26c069"
+  ],
+  "topics": [
+    "transform"
+  ],
+  "features": [
+    "object-rest",
+    "arrow-functions",
+    "type-coercion"
+  ]
+}
