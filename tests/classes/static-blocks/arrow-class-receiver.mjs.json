@@ -1,0 +1,15 @@
+{
+  "sources": [
+    "https://github.com/babel/babel/issues/18758",
+    "https://github.com/babel/babel/commit/a2cd5fa0cbc0d0cda45d86dcf9b4e706b047ee00"
+  ],
+  "topics": [
+    "transform"
+  ],
+  "features": [
+    "static-blocks",
+    "static-fields",
+    "arrow-functions",
+    "this"
+  ]
+}

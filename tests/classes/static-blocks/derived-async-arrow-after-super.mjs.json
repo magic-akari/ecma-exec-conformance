@@ -1,0 +1,17 @@
+{
+  "sources": [
+    "https://github.com/babel/babel/issues/18558",
+    "https://github.com/babel/babel/commit/e8535f588d8ec7fb8c1a84480228e0d9e38c2268"
+  ],
+  "topics": [
+    "transform"
+  ],
+  "features": [
+    "static-blocks",
+    "class-expression",
+    "derived-constructor",
+    "async-functions",
+    "this",
+    "arrow-functions"
+  ]
+}
