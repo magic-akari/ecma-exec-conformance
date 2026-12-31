@@ -1,0 +1,13 @@
+{
+  "sources": [
+    "https://github.com/microsoft/typescript-go/pull/440",
+    "https://github.com/microsoft/TypeScript/commit/2d36569fb3be68d1588cbbf2cf81654da2ac7bb1"
+  ],
+  "topics": [
+    "codegen"
+  ],
+  "features": [
+    "optional-chaining",
+    "method-calls"
+  ]
+}

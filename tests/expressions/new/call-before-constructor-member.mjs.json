@@ -1,0 +1,14 @@
+{
+  "sources": [
+    "https://github.com/microsoft/TypeScript/issues/64981",
+    "https://github.com/microsoft/TypeScript/commit/9973e1c8b56be659acf92d6dde43538866b35d14"
+  ],
+  "topics": [
+    "codegen"
+  ],
+  "features": [
+    "new-expression",
+    "member-access",
+    "parentheses"
+  ]
+}

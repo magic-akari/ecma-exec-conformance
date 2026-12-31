@@ -1,0 +1,14 @@
+{
+  "sources": [
+    "https://github.com/terser/terser/issues/1586",
+    "https://github.com/terser/terser/commit/ebf4a8171c7ec086751acd32b699a9e4c47d0718"
+  ],
+  "topics": [
+    "minify"
+  ],
+  "features": [
+    "optional-chaining",
+    "sequence-expression",
+    "object-literal"
+  ]
+}
