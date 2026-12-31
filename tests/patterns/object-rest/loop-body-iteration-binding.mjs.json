@@ -1,0 +1,15 @@
+{
+  "sources": [
+    "https://github.com/swc-project/swc/issues/6988",
+    "https://github.com/swc-project/swc/commit/f3d660f972a9fef7ee0783125655c4873a5d43fe"
+  ],
+  "topics": [
+    "transform"
+  ],
+  "features": [
+    "object-rest",
+    "for-of",
+    "closures",
+    "lexical-binding"
+  ]
+}

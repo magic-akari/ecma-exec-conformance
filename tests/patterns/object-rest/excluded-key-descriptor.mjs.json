@@ -1,0 +1,14 @@
+{
+  "sources": [
+    "https://github.com/swc-project/swc/issues/11039",
+    "https://github.com/swc-project/swc/commit/4662caf427c67a2aea7dade478b0f7c00276b30e"
+  ],
+  "topics": [
+    "transform"
+  ],
+  "features": [
+    "object-rest",
+    "proxy",
+    "property-descriptors"
+  ]
+}
