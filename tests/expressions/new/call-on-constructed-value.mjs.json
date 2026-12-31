@@ -1,0 +1,15 @@
+{
+  "sources": [
+    "https://github.com/swc-project/swc/issues/12810",
+    "https://github.com/swc-project/swc-ai-issues/issues/119",
+    "https://github.com/swc-project/swc/commit/9123ee4d9b7f433e6c71c10a0552f5495f4379ca"
+  ],
+  "topics": [
+    "transform",
+    "codegen"
+  ],
+  "features": [
+    "new-expression",
+    "call-expression"
+  ]
+}
