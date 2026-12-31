@@ -1,0 +1,14 @@
+{
+  "sources": [
+    "https://github.com/biomejs/biome/pull/2504",
+    "https://github.com/biomejs/biome/commit/3d0b4735bfc716f2f9788739c4db58e19415a465"
+  ],
+  "topics": [
+    "format"
+  ],
+  "features": [
+    "automatic-semicolon-insertion",
+    "block-comments",
+    "throw"
+  ]
+}

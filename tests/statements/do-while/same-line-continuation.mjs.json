@@ -1,0 +1,13 @@
+{
+  "sources": [
+    "https://github.com/rome/tools/pull/1954",
+    "https://github.com/biomejs/biome/commit/32d1f89348f9e684d4f8a5a96900193ab5e3f465"
+  ],
+  "topics": [
+    "parser"
+  ],
+  "features": [
+    "do-while",
+    "automatic-semicolon-insertion"
+  ]
+}
