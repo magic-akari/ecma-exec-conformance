@@ -1,0 +1,13 @@
+{
+  "sources": [
+    "https://github.com/swc-project/swc/issues/12192",
+    "https://github.com/swc-project/swc/commit/246e6156ca14eaa07243ac8d9aa994c91c95cf3d"
+  ],
+  "topics": [
+    "minify"
+  ],
+  "features": [
+    "destructuring-assignment",
+    "object-destructuring"
+  ]
+}

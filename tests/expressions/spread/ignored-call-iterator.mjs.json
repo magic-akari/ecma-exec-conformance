@@ -1,0 +1,13 @@
+{
+  "sources": [
+    "https://github.com/swc-project/swc/issues/12566",
+    "https://github.com/swc-project/swc/commit/ea41a2362b187696c1ba119c7f5879b536790bdb"
+  ],
+  "topics": [
+    "minify"
+  ],
+  "features": [
+    "argument-spread",
+    "iterators"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "sources": [
+    "https://github.com/swc-project/swc/issues/12191",
+    "https://github.com/swc-project/swc/commit/20e9c5fcf8708e09d4c6abf625d1676f851b22a5"
+  ],
+  "topics": [
+    "minify",
+    "parser"
+  ],
+  "features": [
+    "destructuring-assignment",
+    "elisions",
+    "generators",
+    "iterator-close"
+  ]
+}
