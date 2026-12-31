@@ -1,0 +1,17 @@
+{
+  "sources": [
+    "https://github.com/swc-project/swc/issues/8805",
+    "https://github.com/swc-project/swc/commit/063eabd33cd5ee1dbe9e248462519f76f6eacd36",
+    "https://github.com/swc-project/swc/issues/2306",
+    "https://github.com/swc-project/swc/commit/e7189fbdbd131bf2aa452e6d6899327cb9382158"
+  ],
+  "topics": [
+    "transform"
+  ],
+  "features": [
+    "async-generators",
+    "for-await-of",
+    "return",
+    "yield"
+  ]
+}
