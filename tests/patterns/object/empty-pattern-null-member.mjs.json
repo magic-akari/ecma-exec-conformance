@@ -1,6 +1,7 @@
 {
   "sources": [
-    "https://github.com/babel/babel/issues/18210"
+    "https://github.com/babel/babel/issues/18210",
+    "https://github.com/babel/babel/commit/6768aad8c742e12e1f3f4ef5f5babeb04b303959"
   ],
   "topics": [
     "transform"
