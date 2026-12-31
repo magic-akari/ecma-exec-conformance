@@ -5,13 +5,14 @@ function parent() {
   return class {};
 }
 
-function key() {
-  log.push("key");
-  return "field";
+function key(name) {
+  log.push(name);
+  return name;
 }
 
 class Derived extends parent() {
-  static [key()] = log.push("init");
+  [key("field")] = 1;
+  static [key("static")] = log.push("init");
 }
 
 export default log;
