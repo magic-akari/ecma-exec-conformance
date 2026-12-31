@@ -1,0 +1,16 @@
+{
+  "sources": [
+    "https://github.com/swc-project/swc/issues/4486",
+    "https://github.com/swc-project/swc/commit/1ae539aac52cd25dec8be35799e9a56bb513a660"
+  ],
+  "topics": [
+    "transform"
+  ],
+  "features": [
+    "async-functions",
+    "for-in",
+    "let",
+    "await",
+    "closures"
+  ]
+}

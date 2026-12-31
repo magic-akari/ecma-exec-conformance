@@ -1,0 +1,17 @@
+{
+  "sources": [
+    "https://github.com/swc-project/swc/issues/3182",
+    "https://github.com/swc-project/swc/commit/5bee4e490229a3a045d4008b156034c4233ec89e",
+    "https://github.com/swc-project/swc/issues/3135",
+    "https://github.com/swc-project/swc/commit/f78d005a9587d2ea44741c4cef80fa711e8a1d26"
+  ],
+  "topics": [
+    "transform"
+  ],
+  "features": [
+    "async-functions",
+    "arrow-functions",
+    "function-length",
+    "call-expression"
+  ]
+}
