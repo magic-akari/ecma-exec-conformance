@@ -1,0 +1,14 @@
+{
+  "sources": [
+    "https://github.com/microsoft/TypeScript/issues/47079",
+    "https://github.com/microsoft/TypeScript/commit/63d9d4c8bfc8409c0305c3dae0ab1252c5b627f9"
+  ],
+  "topics": [
+    "transform"
+  ],
+  "features": [
+    "object-rest",
+    "default-parameters",
+    "destructuring-binding"
+  ]
+}

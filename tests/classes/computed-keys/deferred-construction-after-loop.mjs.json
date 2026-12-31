@@ -1,0 +1,14 @@
+{
+  "sources": [
+    "https://github.com/microsoft/TypeScript/issues/27864",
+    "https://github.com/microsoft/TypeScript/commit/b2d1f537f114ad401dd90bccc1b5ef75c589e423"
+  ],
+  "topics": [
+    "transform"
+  ],
+  "features": [
+    "class-fields",
+    "computed-properties",
+    "for-of"
+  ]
+}

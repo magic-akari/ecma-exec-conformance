@@ -1,0 +1,13 @@
+{
+  "sources": [
+    "https://github.com/microsoft/TypeScript/issues/31469",
+    "https://github.com/microsoft/TypeScript/commit/47e3fedb5dda79bcaa33b1e9d424a8591b7f4c40"
+  ],
+  "topics": [
+    "transform"
+  ],
+  "features": [
+    "object-spread",
+    "getters"
+  ]
+}

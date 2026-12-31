@@ -1,0 +1,13 @@
+{
+  "sources": [
+    "https://github.com/evanw/esbuild/issues/956",
+    "https://github.com/evanw/esbuild/commit/15745ac4ca945f83910e4391d4ad233b08cc8744"
+  ],
+  "topics": [
+    "transform"
+  ],
+  "features": [
+    "object-rest",
+    "destructuring-assignment"
+  ]
+}
