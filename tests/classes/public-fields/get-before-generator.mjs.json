@@ -1,0 +1,14 @@
+{
+  "sources": [
+    "https://github.com/microsoft/TypeScript/issues/59549",
+    "https://github.com/microsoft/TypeScript/commit/bd1641f7691909450147cc38cc6f5e55b79e0545"
+  ],
+  "topics": [
+    "parser"
+  ],
+  "features": [
+    "class-fields",
+    "automatic-semicolon-insertion",
+    "generator-methods"
+  ]
+}

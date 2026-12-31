@@ -1,0 +1,14 @@
+{
+  "sources": [
+    "https://github.com/microsoft/TypeScript/issues/64883",
+    "https://github.com/microsoft/TypeScript/commit/f2dc8795efe4244f2edd9296de46f989df4a20ae"
+  ],
+  "topics": [
+    "parser"
+  ],
+  "features": [
+    "class-fields",
+    "automatic-semicolon-insertion",
+    "identifier-escapes"
+  ]
+}

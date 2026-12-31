@@ -1,0 +1,13 @@
+{
+  "sources": [
+    "https://github.com/evanw/esbuild/issues/701",
+    "https://github.com/evanw/esbuild/commit/0baaa8b780584415726ead033049a2b4945e437b"
+  ],
+  "topics": [
+    "parser"
+  ],
+  "features": [
+    "arrow-functions",
+    "automatic-semicolon-insertion"
+  ]
+}

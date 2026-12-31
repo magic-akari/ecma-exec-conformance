@@ -1,0 +1,14 @@
+{
+  "sources": [
+    "https://github.com/terser/terser/issues/1574",
+    "https://github.com/terser/terser/commit/dbb14ae72fa1b4533c5b1fc441090f35a23ca2bc"
+  ],
+  "topics": [
+    "parser"
+  ],
+  "features": [
+    "class-fields",
+    "automatic-semicolon-insertion",
+    "numeric-literal"
+  ]
+}
