@@ -1,11 +1,15 @@
 class Pair {
   #first = 1;
 
-  unpack(values) {
+  source() {
+    return [8];
+  }
+
+  unpack() {
     let second;
-    [this.#first, second = this.#first] = values;
+    [this.#first, second = this.#first] = this.source();
     return [this.#first, second];
   }
 }
 
-export default new Pair().unpack([8]);
+export default new Pair().unpack();

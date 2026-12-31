@@ -1,11 +1,14 @@
 class Cache {
+  static fallback = 0;
   #entry;
 
-  read(value) {
-    this.#entry ??= value;
+  read() {
+    this.#entry ??= Cache.fallback;
     return this.#entry;
   }
 }
 
 const cache = new Cache();
-export default [cache.read(0), cache.read(3)];
+const first = cache.read();
+Cache.fallback = 3;
+export default [first, cache.read()];

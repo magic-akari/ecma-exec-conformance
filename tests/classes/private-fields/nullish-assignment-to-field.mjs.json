@@ -9,6 +9,7 @@
   "features": [
     "private-fields",
     "logical-assignment",
-    "nullish-coalescing"
+    "nullish-coalescing",
+    "static-fields"
   ]
 }
