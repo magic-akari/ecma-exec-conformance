@@ -1,0 +1,13 @@
+{
+  "sources": [
+    "https://github.com/evanw/esbuild/issues/2619",
+    "https://github.com/evanw/esbuild/commit/ccc8e8b31f90fc0464d12cf125ecf2df4d2a68ae"
+  ],
+  "topics": [
+    "minify"
+  ],
+  "features": [
+    "compound-assignment",
+    "evaluation-order"
+  ]
+}

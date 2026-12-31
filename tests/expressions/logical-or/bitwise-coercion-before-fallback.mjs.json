@@ -1,0 +1,13 @@
+{
+  "sources": [
+    "https://github.com/terser/terser/commit/4f373caa7fa20dbe939bed710c5b6ea90b2b6fa9"
+  ],
+  "topics": [
+    "minify"
+  ],
+  "features": [
+    "bitwise-and",
+    "logical-or",
+    "bitwise-xor"
+  ]
+}

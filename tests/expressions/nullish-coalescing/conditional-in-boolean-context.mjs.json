@@ -1,0 +1,13 @@
+{
+  "sources": [
+    "https://github.com/terser/terser/issues/1719",
+    "https://github.com/terser/terser/commit/9fc8a85aaa7087d2b8c9b4b31d267202b731b5f1"
+  ],
+  "topics": [
+    "minify"
+  ],
+  "features": [
+    "nullish-coalescing",
+    "conditional-expression"
+  ]
+}

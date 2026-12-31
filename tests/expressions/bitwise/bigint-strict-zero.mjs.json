@@ -1,7 +1,9 @@
 {
   "sources": [
     "https://github.com/evanw/esbuild/issues/4065",
-    "https://github.com/evanw/esbuild/commit/da1de1bf77a65f06654b49878d9ec4747ddaa21f"
+    "https://github.com/evanw/esbuild/commit/da1de1bf77a65f06654b49878d9ec4747ddaa21f",
+    "https://github.com/terser/terser/issues/1587",
+    "https://github.com/terser/terser/commit/00a9ca46ed8ddc84cfd4cc0f08242b03b5d0c423"
   ],
   "topics": [
     "minify"
