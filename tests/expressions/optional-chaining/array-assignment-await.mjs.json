@@ -9,6 +9,8 @@
   "features": [
     "optional-chaining",
     "destructuring-assignment",
-    "async-functions"
+    "async-functions",
+    "default-parameters",
+    "arrow-functions"
   ]
 }

@@ -1,7 +1,24 @@
-async function read(factory) {
-  const out = {};
-  [out.value = factory()?.pick(await Promise.resolve("ok"))] = [];
-  return [out.value];
+const log = [];
+
+function makeAssigner(
+  assign = async (open, wait, target) => (
+    [target.value = open()?.read(await wait())] = [], target.value
+  )
+) {
+  return assign;
 }
 
-export default read(() => ({ pick(value) { return value; } }));
+async function run() {
+  const assign = makeAssigner();
+  const item = { base: 2, read(n) { return this.base + n; } };
+  const wait = async () => {
+    log.push("wait");
+    return 4;
+  };
+  log.push(await assign(() => item, wait, {}));
+  const skipped = await assign(() => null, wait, {});
+  log.push(skipped === undefined);
+  return log;
+}
+
+export default run();

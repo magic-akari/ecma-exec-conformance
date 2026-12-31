@@ -1,0 +1,15 @@
+{
+  "sources": [
+    "https://github.com/swc-project/swc/issues/12893",
+    "https://github.com/swc-project/swc/commit/228dbe3023a32dc5a8dc0f903b512ef2310bd029"
+  ],
+  "topics": [
+    "transform"
+  ],
+  "features": [
+    "tagged-templates",
+    "async-functions",
+    "await",
+    "call-expression"
+  ]
+}

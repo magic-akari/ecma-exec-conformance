@@ -1,8 +1,20 @@
-function* read(factory) {
-  const [value = factory()?.add(yield "input")] = [];
+function* read(source) {
+  const [value = source.open()?.add(yield "input")] = [];
   return value;
 }
 
-const it = read(() => ({ base: 5, add(n) { return this.base + n; } }));
-const skipped = read(() => null).next();
-export default [it.next().value, it.next(3).value, skipped.done];
+let calls = 0;
+const source = {
+  item: { base: 5, add(n) { return this.base + n; } },
+  open() {
+    calls++;
+    return this.item;
+  }
+};
+
+const it = read(source);
+const first = it.next();
+const last = it.next(3);
+source.item = null;
+const skipped = read(source).next();
+export default [first.value, last.value, skipped.done, skipped.value === undefined, calls];
