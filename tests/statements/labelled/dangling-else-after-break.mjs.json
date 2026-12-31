@@ -1,0 +1,15 @@
+{
+  "sources": [
+    "https://github.com/evanw/esbuild/issues/2139",
+    "https://github.com/evanw/esbuild/commit/d8cbaa0497d9f91b1ab07407efcf8050a07bd926"
+  ],
+  "topics": [
+    "minify",
+    "codegen"
+  ],
+  "features": [
+    "labelled-statement",
+    "if-statement",
+    "break"
+  ]
+}

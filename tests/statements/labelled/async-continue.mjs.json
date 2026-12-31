@@ -1,0 +1,14 @@
+{
+  "sources": [
+    "https://github.com/rome/tools/issues/3612",
+    "https://github.com/biomejs/biome/commit/4a90642aac1da15fb4ee62fb45161e9a2152df4f"
+  ],
+  "topics": [
+    "parser"
+  ],
+  "features": [
+    "labelled-statement",
+    "continue",
+    "for-of"
+  ]
+}

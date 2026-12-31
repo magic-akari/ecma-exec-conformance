@@ -1,0 +1,15 @@
+{
+  "sources": [
+    "https://github.com/evanw/esbuild/pull/1671",
+    "https://github.com/evanw/esbuild/commit/bc0a14a18ad37d7c0ec60a23d7b2ff140fb38a1c"
+  ],
+  "topics": [
+    "parser"
+  ],
+  "features": [
+    "labelled-statement",
+    "function-scope",
+    "while-loop",
+    "break"
+  ]
+}

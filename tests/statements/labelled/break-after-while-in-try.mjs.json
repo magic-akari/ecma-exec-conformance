@@ -1,0 +1,15 @@
+{
+  "sources": [
+    "https://github.com/evanw/esbuild/issues/4064",
+    "https://github.com/evanw/esbuild/commit/11df6bfd922bd295106205143a35a55769680482"
+  ],
+  "topics": [
+    "minify"
+  ],
+  "features": [
+    "labelled-statement",
+    "try-catch",
+    "while-loop",
+    "break"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "sources": [
+    "https://github.com/microsoft/TypeScript/issues/21626",
+    "https://github.com/microsoft/TypeScript/commit/6736ced51d4e48a17969045e85f976509452d90f"
+  ],
+  "topics": [
+    "transform"
+  ],
+  "features": [
+    "labelled-statement",
+    "async-functions",
+    "break"
+  ]
+}
