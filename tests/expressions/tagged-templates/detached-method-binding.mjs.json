@@ -1,0 +1,15 @@
+{
+  "sources": [
+    "https://github.com/oven-sh/bun/issues/44578",
+    "https://github.com/oven-sh/bun/pull/50396",
+    "https://github.com/oven-sh/bun/commit/bd896dafb490380b33817926ff4b22584d4a940b"
+  ],
+  "topics": [
+    "transform",
+    "minify"
+  ],
+  "features": [
+    "tagged-templates",
+    "this"
+  ]
+}
