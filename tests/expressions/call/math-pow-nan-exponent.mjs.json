@@ -1,0 +1,13 @@
+{
+  "sources": [
+    "https://github.com/swc-project/swc/issues/9193",
+    "https://github.com/swc-project/swc/commit/2b361e679a7c973177c44029dc85867f5261e902"
+  ],
+  "topics": [
+    "minify"
+  ],
+  "features": [
+    "math-pow",
+    "nan"
+  ]
+}

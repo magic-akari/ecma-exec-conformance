@@ -1,0 +1,14 @@
+{
+  "sources": [
+    "https://github.com/swc-project/swc/issues/2191",
+    "https://github.com/swc-project/swc/commit/2c477780f05eb8272414bddf5e3a80e1bf086e85"
+  ],
+  "topics": [
+    "transform"
+  ],
+  "features": [
+    "exponentiation",
+    "unary-minus",
+    "parentheses"
+  ]
+}

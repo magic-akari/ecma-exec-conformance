@@ -1,0 +1,12 @@
+{
+  "sources": [
+    "https://github.com/swc-project/swc-ai-issues/issues/354"
+  ],
+  "topics": [
+    "minify"
+  ],
+  "features": [
+    "exponentiation",
+    "infinity"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "sources": [
+    "https://github.com/swc-project/swc/issues/12634",
+    "https://github.com/swc-project/swc/commit/5f28be21eb862bb5112c69311ba5d1b6acec9008"
+  ],
+  "topics": [
+    "minify"
+  ],
+  "features": [
+    "multiplication",
+    "floating-point"
+  ]
+}
