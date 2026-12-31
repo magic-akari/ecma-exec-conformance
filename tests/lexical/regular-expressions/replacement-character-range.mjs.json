@@ -1,0 +1,13 @@
+{
+  "sources": [
+    "https://github.com/microsoft/TypeScript/issues/65076",
+    "https://github.com/microsoft/TypeScript/commit/e4b2d9af2fe098367dc2101f420835f8c0d3a048"
+  ],
+  "topics": [
+    "parser"
+  ],
+  "features": [
+    "regular-expressions",
+    "unicode"
+  ]
+}

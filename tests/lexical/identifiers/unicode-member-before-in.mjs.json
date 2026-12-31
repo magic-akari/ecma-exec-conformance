@@ -1,0 +1,14 @@
+{
+  "sources": [
+    "https://github.com/evanw/esbuild/issues/2910",
+    "https://github.com/evanw/esbuild/commit/1db6e12a9883ff49ad84a47fc07432b61dd7c198"
+  ],
+  "topics": [
+    "codegen",
+    "minify"
+  ],
+  "features": [
+    "unicode-identifiers",
+    "in-operator"
+  ]
+}

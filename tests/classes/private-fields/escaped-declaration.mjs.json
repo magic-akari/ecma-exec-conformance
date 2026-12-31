@@ -1,0 +1,13 @@
+{
+  "sources": [
+    "https://github.com/microsoft/TypeScript/issues/50851",
+    "https://github.com/microsoft/TypeScript/commit/d90795e799ca8e41aabd6d0852abb585138200ef"
+  ],
+  "topics": [
+    "parser"
+  ],
+  "features": [
+    "private-fields",
+    "identifier-escapes"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "sources": [
+    "https://github.com/swc-project/swc/pull/12358",
+    "https://github.com/swc-project/swc/commit/478aaeefab89206fd25f2fd1b5c41213dd7435d6"
+  ],
+  "topics": [
+    "parser"
+  ],
+  "features": [
+    "identifier-escapes",
+    "object-literal",
+    "destructuring-binding"
+  ]
+}
