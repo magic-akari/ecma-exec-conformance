@@ -1,0 +1,15 @@
+{
+  "sources": [
+    "https://github.com/swc-project/swc/issues/12339",
+    "https://github.com/swc-project/swc/blob/93480832352270aeae2624c1729867fd84c11c39/crates/swc_ecma_transforms_compat/tests/object-rest-spread/assignment-rhs/iterable/exec.js"
+  ],
+  "topics": [
+    "transform"
+  ],
+  "features": [
+    "object-rest",
+    "array-destructuring",
+    "destructuring-assignment",
+    "iterators"
+  ]
+}
