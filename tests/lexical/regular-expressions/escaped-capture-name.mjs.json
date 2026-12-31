@@ -1,5 +1,6 @@
 {
   "sources": [
+    "https://github.com/microsoft/TypeScript/issues/63995",
     "https://github.com/microsoft/TypeScript/pull/63996",
     "https://github.com/microsoft/TypeScript/commit/a6fab636c7840e8430a02d4a5e7137ac55f78aa9"
   ],

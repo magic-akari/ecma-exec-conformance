@@ -1,5 +1,6 @@
 {
   "sources": [
+    "https://github.com/microsoft/typescript-go/issues/4096",
     "https://github.com/microsoft/typescript-go/pull/4103",
     "https://github.com/microsoft/TypeScript/commit/468b29ab3cb42a349913111c09b6105e82d514e9"
   ],
