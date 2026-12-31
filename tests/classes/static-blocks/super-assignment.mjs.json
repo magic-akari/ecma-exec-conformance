@@ -1,0 +1,15 @@
+{
+  "sources": [
+    "https://github.com/swc-project/swc/issues/6305",
+    "https://github.com/swc-project/swc/commit/0f9d930f738322119e7ade40d815f21ba398b152",
+    "https://github.com/swc-project/swc/commit/6cc9e90ef4eaa658919237fb183ee3bbce286968"
+  ],
+  "topics": [
+    "transform"
+  ],
+  "features": [
+    "static-blocks",
+    "super",
+    "assignment-expression"
+  ]
+}

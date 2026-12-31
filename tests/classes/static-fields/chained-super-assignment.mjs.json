@@ -1,0 +1,19 @@
+{
+  "sources": [
+    "https://github.com/swc-project/swc/issues/6309",
+    "https://github.com/swc-project/swc/commit/064baa3052425dca7db869195252acee0f1350b6"
+  ],
+  "topics": [
+    "transform"
+  ],
+  "features": [
+    "static-fields",
+    "super",
+    "compound-assignment"
+  ],
+  "variants": [
+    {
+      "classFields": "assign"
+    }
+  ]
+}
