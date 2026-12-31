@@ -1,8 +1,12 @@
-const view = {
-  render() {
-    return this === undefined;
-  }
-};
+function render(parts, value) {
+  return [this === undefined, value];
+}
 
-const render = view.render;
-export default [render`text`];
+const view = { render };
+
+function show(value) {
+  const tag = view.render;
+  return tag`value=${value}`;
+}
+
+export default [show(4)];

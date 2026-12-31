@@ -1,2 +1,4 @@
-var await = 3;
-module.exports = [await++, await];
+await++;
+var await;
+
+module.exports = [await];
